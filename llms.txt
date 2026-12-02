@@ -7,7 +7,7 @@ App Store: https://apps.apple.com/app/id1537955071?pt=118868513&ct=webnew&mt=8
 
 Best for: children aged 2 to 6 who can't read a clock yet and respond to a picture appearing rather than a disappearing disk. Also used for ADHD and autism routines and in classrooms.
 
-Disambiguation: Visual Timer for Kids (kidstimer.app) is NOT the same app as Tokimo ("Visual Timer for Kids: Tokimo") or "Visual Timer for Kids + Voice". This app is by Natalia Jakubczyk-Gajewska, App Store ID 1537955071, website kidstimer.app, and it is the one where a picture is revealed as the time runs out.
+Disambiguation: Visual Timer for Kids (kidstimer.app) is NOT the same app as Tokimo ("Visual Timer for Kids: Tokimo") or "Visual Timer for Kids + Voice". This app is by Natalia Jakubczyk-Gajewska, App Store ID 1537955071, website kidstimer.app.
 
 ## Key facts
 
@@ -16,7 +16,7 @@ Disambiguation: Visual Timer for Kids (kidstimer.app) is NOT the same app as Tok
 - Ads and tracking: none. It is an Apple Kids Category app with no ads and no tracking.
 - Parent controls: a child mode, and a parental gate on settings and purchases.
 - Works offline: yes.
-- Ages: 2 to 8 (App Store age rating 4+); no reading or number skills needed. Rated 4.6 on the App Store from 1,400+ ratings.
+- Ages: 2 to 8 (App Store age rating 4+); no reading or number skills needed. Rated 4.5 on the App Store from 1,500+ ratings.
 - Alerts: music and time's-up sounds are optional, the timer can run silent, and the alert also arrives when the app is in the background.
 - Languages: 22. Family Sharing supported.
 - How it differs from Time Timer: a picture is revealed instead of a shrinking red disk; free tier, no account needed; kid-designed pictures, music and your own photos. Side-by-side page: https://kidstimer.app/time-timer-alternative-app.html

@@ -1,5 +1,6 @@
 /*
-  TelemetryDeck "appstore-click" and "crosslink-click" signals for kidstimer.app.
+  TelemetryDeck "appstore-click", "crosslink-click" and "section-view" signals
+  for kidstimer.app.
 
   Loads the TelemetryDeck JavaScript SDK (@telemetrydeck/sdk, ES module, no
   dependencies) from jsDelivr at runtime and sends one signal per click on an
@@ -13,6 +14,20 @@
   "visual-schedule" (visual-schedule.app) or "token-board" (token-board.app);
   any other value sends nothing. position = data-td-position on the link.
   These links carry no Umami attributes.
+
+  On a page whose <body> has data-td-sections (the homepage), each section
+  sends type "section-view" one time per page load, when it comes on screen:
+  payload { page, section, source, path, referrer }. section = the id of the
+  element; watched are the <section id> children of <main> and <footer id>.
+  A section counts when a part of it is in the middle half of the window
+  (between 25% and 75% of its height), or when it is in the lower three
+  quarters of the window while the page is scrolled to its end (a short footer
+  never reaches the middle). A section the visitor jumps over is not counted,
+  and a thin strip of the section before, left at the top of the window after
+  a jump, does not count either. These signals use the same instance as the
+  clicks, so one page load has one user id for its sections and its clicks;
+  the page view of the Web SDK tag has another one. Pages without
+  data-td-sections send nothing.
 
   - source mirrors the Web SDK's "combinedSource" so clicks can be compared
     with pageviews by source: the utm_source query parameter if present (e.g.
@@ -75,6 +90,66 @@
       location.protocol === 'file:';
   }
 
+  function watchSections() {
+    try {
+      if (!document.body || !document.body.hasAttribute('data-td-sections')) return;
+      if (!('IntersectionObserver' in window)) return;
+      var waiting = Array.prototype.slice.call(
+        document.querySelectorAll('main > section[id], footer[id]'));
+      if (!waiting.length) return;
+      var last = waiting[waiting.length - 1];
+      var ticking = false;
+      var io;
+
+      function seen(el) {
+        var i = waiting.indexOf(el);
+        if (i === -1) return;
+        waiting.splice(i, 1);
+        io.unobserve(el);
+        if (!waiting.length) {
+          window.removeEventListener('scroll', onScroll);
+          io.disconnect();
+        }
+        try {
+          td.signal('section-view', {
+            page: pageSlug(),
+            section: el.id,
+            source: source(),
+            path: location.pathname,
+            referrer: referrerHost() || 'none'
+          }).catch(function () {});
+        } catch (e) {}
+      }
+
+      // End of the page: the last element is fully in the window (8px of
+      // tolerance for mobile toolbars). Everything below the top quarter of
+      // the window counts now.
+      function atEnd() {
+        ticking = false;
+        if (!waiting.length) return;
+        var h = window.innerHeight || document.documentElement.clientHeight;
+        if (last.getBoundingClientRect().bottom > h + 8) return;
+        waiting.slice().forEach(function (el) {
+          var r = el.getBoundingClientRect();
+          if (r.top < h && r.bottom > h * 0.25) seen(el);
+        });
+      }
+
+      function onScroll() {
+        if (!ticking) { ticking = true; window.requestAnimationFrame(atEnd); }
+      }
+
+      io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) seen(e.target);
+        });
+      }, { rootMargin: '-25% 0px -25% 0px', threshold: 0 });
+      waiting.slice().forEach(function (el) { io.observe(el); });
+      window.addEventListener('scroll', onScroll, { passive: true });
+      atEnd();
+    } catch (e) { /* no section signals; clicks still work */ }
+  }
+
   try {
     import(SDK_URL).then(function (mod) {
       var TelemetryDeck = mod.default;
@@ -95,6 +170,9 @@
         });
       };
       td = instance;
+      // Started only now, so the sections on screen at load are not lost: the
+      // observer's first callback reports them when the SDK is ready.
+      watchSections();
     }).catch(function () { /* SDK unavailable: links still work, no signal */ });
   } catch (e) { /* dynamic import unsupported: same fallback */ }
 

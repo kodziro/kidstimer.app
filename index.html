@@ -1,336 +1,1581 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Visual Timer for Kids — Free Visual Countdown Timer App for iPhone &amp; iPad</title>
-<meta name="description" content="Visual Timer for Kids (kidstimer.app) turns time into a picture kids can see. The free picture-reveal timer app for toddlers, ADHD &amp; autism routines, homework, screen time and the classroom. No ads, works offline. 4.6★ on the App Store.">
-<link rel="canonical" href="https://kidstimer.app/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Visual Timer for Kids — See Time, Not Just Numbers">
-<meta property="og:description" content="A picture is slowly revealed as time counts down — so kids finally understand what “5 more minutes” means. Free on the App Store.">
-<meta property="og:url" content="https://kidstimer.app/">
-<meta property="og:image" content="https://kidstimer.app/assets/screenshot-1.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/icon.png">
-<link rel="apple-touch-icon" href="assets/icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script>
-/* Asset fallback: if local files in assets/ are missing, load the official icon
-   and screenshots straight from Apple's CDN via the public iTunes lookup API.
-   Self-hosted files (fetch_assets.py) always win when present. */
-(function(){
-  var pending=[], data=null, requested=false, done=false;
-  function finish(img,kind){
-    if(kind==='icon'){ img.outerHTML='<span class="dot">⏱</span>'; }
-    else { var f=img.closest('.shot'); if(f) f.style.display='none'; }
-  }
-  function apply(){
-    pending.forEach(function(p){
-      var img=p[0], kind=p[1], i=p[2], url=null;
-      if(data){
-        if(kind==='icon') url=data.artworkUrl512||data.artworkUrl100;
-        else url=(data.screenshotUrls||[])[i-1];
-      }
-      if(url){ img.onerror=function(){finish(img,kind)}; img.src=url; img.style.visibility=''; }
-      else finish(img,kind);
-    });
-    pending=[];
-  }
-  window.__vtk=function(json){ done=true; data=(json.results&&json.results[0])||null; apply(); };
-  window.vtkMiss=function(img,kind,i){
-    img.style.visibility='hidden';
-    pending.push([img,kind,i]);
-    if(done){ apply(); return; }
-    if(!requested){
-      requested=true;
-      var s=document.createElement('script');
-      s.src='https://itunes.apple.com/lookup?id=1537955071&country=us&callback=__vtk';
-      s.onerror=function(){ done=true; apply(); };
-      document.head.appendChild(s);
-      setTimeout(function(){ if(!done){ done=true; apply(); } }, 6000);
-    }
-  };
-})();
-</script>
-<script type="application/ld+json">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visual Timer for Kids App: A Picture Appears as Time Passes</title>
+  <meta name="description" content="The Visual Timer for Kids app uncovers a hidden picture as time runs down, so little ones can see how much time is left. Free to download for iPhone and iPad." />
+  <link rel="canonical" href="https://kidstimer.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Visual Timer for Kids App: A Picture Appears as Time Passes" />
+  <meta property="og:description" content="The Visual Timer for Kids app uncovers a hidden picture as time runs down, so little ones can see how much time is left. Free to download for iPhone and iPad." />
+  <meta property="og:url" content="https://kidstimer.app/" />
+  <meta property="og:image" content="https://kidstimer.app/og-homepage.jpg" />
+  <meta property="og:image:width" content="2400" />
+  <meta property="og:image:height" content="1260" />
+  <meta property="og:image:alt" content="Visual Timer for Kids: a picture appears as time runs down. The app screen shows a cat picture half uncovered." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://kidstimer.app/og-homepage.jpg" />
+  <link rel="icon" type="image/png" href="images/icon-48.png" />
+  <link rel="apple-touch-icon" href="images/icon-180.png" />
+  <link rel="preload" as="image" href="images/app-timer-running-00-08-520.webp" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet" />
+  <!-- structured data (step 13): only facts that are on the page; the FAQ block repeats the FAQ word for word -->
+  <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Visual Timer for Kids",
-  "alternateName": "Visual Timer for Kids (kidstimer.app)",
-  "sameAs": "https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&ct=webnew&mt=8",
-  "operatingSystem": "iOS 17.6 or later, iPadOS 17.6 or later",
-  "applicationCategory": "EducationalApplication",
-  "description": "Visual Timer for Kids (kidstimer.app) is a free picture-reveal timer app for children on iPhone, iPad and Apple Silicon Macs, made by Natalia Jakubczyk-Gajewska. A picture is slowly revealed as time passes, helping kids understand time during homework, screen time, tooth brushing, chores and daily routines. Helpful for kids with ADHD and autism. No ads, no tracking, works offline.",
-  "isAccessibleForFree": true,
-  "featureList": [
-    "Platform: iPhone, iPad and Apple Silicon Macs; no Android version",
-    "Price: free to download and use; premium content via subscription",
-    "Ads and tracking: none (Apple Kids Category app)",
-    "Parent controls: child mode and a parental gate on settings and purchases",
-    "Works offline: yes",
-    "Ages: 2 to 8, no reading or number skills needed; rated 4.6 from 1,400+ App Store ratings",
-    "Alerts: optional music and time's-up sounds, can run silent, alert arrives in the background",
-    "Languages: 22; Family Sharing supported"
-  ],
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.6", "ratingCount": "1400"},
-  "author": {"@type": "Person", "name": "Natalia Jakubczyk-Gajewska"},
-  "installUrl": "https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&ct=webnew&mt=8",
-  "screenshot": "https://kidstimer.app/assets/screenshot-1.jpg"
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://kidstimer.app/#maker",
+   "name": "Natalia Jakubczyk-Gajewska",
+   "email": "AppsForParents@gmail.com"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://kidstimer.app/#website",
+   "url": "https://kidstimer.app/",
+   "name": "Visual Timer for Kids",
+   "publisher": {
+    "@id": "https://kidstimer.app/#maker"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://kidstimer.app/#app",
+   "name": "Visual Timer for Kids",
+   "url": "https://kidstimer.app/",
+   "description": "The Visual Timer for Kids app uncovers a hidden picture as time runs down, so little ones can see how much time is left. Free to download for iPhone and iPad.",
+   "operatingSystem": "iOS, iPadOS",
+   "applicationCategory": "EducationalApplication",
+   "isAccessibleForFree": true,
+   "author": {
+    "@id": "https://kidstimer.app/#maker"
+   },
+   "installUrl": "https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&ct=webnew&mt=8",
+   "sameAs": "https://apps.apple.com/app/id1537955071",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "description": "Free to download. Premium is a weekly or yearly subscription; prices depend on your country, and the app shows them before you buy."
+   },
+   "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "ratingCount": "1500",
+    "bestRating": "5"
+   }
+  }
+ ]
 }
-</script>
-<script type="application/ld+json">
+  </script>
+  <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type":"Question","name":"What is a visual timer for kids?","acceptedAnswer":{"@type":"Answer","text":"A visual timer shows time passing as something a child can see instead of numbers on a clock. In Visual Timer for Kids, a picture is gradually revealed as the countdown runs, so even toddlers who can't tell time understand how much is left."}},
-    {"@type":"Question","name":"Is a visual timer good for kids with ADHD?","acceptedAnswer":{"@type":"Answer","text":"Yes. Visual timers make remaining time concrete, which helps children with ADHD who experience time blindness. The visible progress, gentle music and a clear 3-2-1 ending signal support focus and calmer transitions."}},
-    {"@type":"Question","name":"Does a visual timer help autistic children with transitions?","acceptedAnswer":{"@type":"Answer","text":"Visual countdown timers are a widely used visual support for autistic children. Seeing exactly how much time remains makes transitions predictable and reduces the anxiety of activities ending suddenly."}},
-    {"@type":"Question","name":"How do I end screen time without a tantrum?","acceptedAnswer":{"@type":"Answer","text":"Set a visual timer where your child can see it and let the timer be the one that says time is up. Because kids watch the picture being revealed, the end of screen time is expected rather than a surprise, which defuses most battles."}},
-    {"@type":"Question","name":"Is Visual Timer for Kids free?","acceptedAnswer":{"@type":"Answer","text":"Yes — the app is free to download and use on iPhone and iPad, with optional premium pictures, music and backgrounds available via in-app purchase. Family Sharing is supported."}},
-    {"@type":"Question","name":"Is Visual Timer for Kids the same app as Tokimo or Visual Timer for Kids + Voice?","acceptedAnswer":{"@type":"Answer","text":"No. Visual Timer for Kids is made by Natalia Jakubczyk-Gajewska, has App Store ID 1537955071 and its website is kidstimer.app. It is the one where a picture is revealed as the time runs out. Tokimo and Visual Timer for Kids + Voice are different apps from other developers."}},
-    {"@type":"Question","name":"Does the timer keep running if I leave the app?","acceptedAnswer":{"@type":"Answer","text":"Yes. Visual Timer for Kids works in the background and sends a notification and alert the moment time is up."}},
-    {"@type":"Question","name":"Can toddlers who can't read numbers use it?","acceptedAnswer":{"@type":"Answer","text":"That's exactly who it's designed for. No reading or number skills are needed — the shrinking cover and appearing picture do all the explaining for children as young as 2–3."}},
-    {"@type":"Question","name":"Can I use it as a 2-minute tooth brushing timer?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set 2 minutes, pick a fun picture and let your child brush until the full image appears — the dentist-recommended two minutes, made visible."}},
-    {"@type":"Question","name":"Does it work for classrooms and centers?","acceptedAnswer":{"@type":"Answer","text":"Teachers use it on a classroom iPad for centers, clean-up, circle time and turn-taking. Early-childhood educators report children ask for the timer for their turn instead of fighting over toys."}},
-    {"@type":"Question","name":"Can I personalize the timer?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose from 200 kid-designed pictures, 27 backgrounds, 20 music themes and 10 end-of-timer sounds — or reveal your own photos from your library."}}
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is a visual timer for kids?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A visual timer shows time as a picture or a shape that changes, so a child who cannot read a clock can see how much time is left. In this app, a colored disc shrinks and uncovers a picture."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a free version, and what is in it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. The free version is the full timer with 2 pictures, 2 backgrounds, 2 music tracks and 2 alarm sounds, for 100 timer starts in total. Each resume after a pause counts as a start, and the app shows no counter. No account needed. After the 100 starts, the timer needs Premium."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much does Premium cost?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Premium is a weekly or yearly subscription, and prices depend on your country, so the app shows them before you buy. The weekly plan has a lower price in its first week and then renews at the normal weekly price. There is no free trial; the free version is the way to try it. You can cancel at any time, and Premium can be shared with Family Sharing."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it have ads?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No third-party ads, in the free version too. Settings, behind the parental gate, shows the developer's other apps."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can my child pause or stop the timer?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not with child mode on. Child mode disables every button while the timer runs, pause and stop included. It is off until you switch it on in Settings, and it locks one second after the start. It locks you out too: until time is up, you cannot pause, stop or open Settings in the app. A child can still leave the app, and a timer does not come back if the app is closed completely."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can the picture stay a secret until the end?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. With \"Hide picture\" on, the picture stays covered until the timer ends."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What age is it for, and does my child need to read numbers?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "From about age 2 through the early school years. Professionals often suggest visual timers from about age 2 (a pediatric sleep consultant writing for Huckleberry, \"When and how do you use timers with kids?\"), and reviewers use this app with toddlers, preschoolers and whole classrooms. On the App Store it is in the Kids Category for ages 6–8, with a 4+ rating. Your child does not need to read the numbers: the shrinking disc and the picture show that the end is coming."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I use it for \"five more minutes\" or the end of screen time?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Say what happens when the picture is complete (\"when the whole picture is there, we go\"), let your child pick the picture, and press start. Then point at the picture instead of repeating the warning. It won't work every time, but it gives your child something to see. The guide \"End Screen Time Without Tantrums\" has more."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I use it as a 2-minute tooth brushing timer?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Set 2 minutes, and your child brushes until the whole picture is there."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it work in classrooms, daycare and therapy?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Teachers and therapists who reviewed the app use it for turns, breaks and the end of a task. It shows one timer at a time, on one iPhone or iPad."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is a visual timer good for kids with ADHD or autism?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For autism, often yes; for ADHD, it can help a child see time pass. A University of Colorado Denver guide for teachers says visual timers support all children and are especially helpful for kids with autism, developmental delays, or trouble with transitions. Understood.org says trouble judging time is especially common in kids with ADHD, and suggests a visual timer or countdown clock. Both sources are general, not about this app. We have not tested this app for it, and it is not a treatment. In our reviews, teachers say they use it with autistic students."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does the timer keep running if I leave the app?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, when the screen locks or you switch to another app. The time keeps counting, and a notification tells you when time is up, if you allowed notifications. Three limits: a timer does not come back if the app is closed completely, the notification text is in English, and it repeats every day at the same time until you open the app again."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I set it for longer than one minute?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Any time from 1 second to 9 h 59 min 59 s, in the free version too. It runs one timer at a time."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there an iPad version? An Android version?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes for iPad, no for Android. It runs on iPhone, iPad and Macs with Apple silicon, in 22 languages."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I see the purchase banner while the timer runs?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The banner is hidden while the timer runs."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why do I hear no sound?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Most often a switch is off. Check these three things. In the app: the music and sound effects switches in Settings, and the mute button on the timer screen. On the device: the volume. When the phone is locked or another app is open, the time's-up sound is a notification, so it follows the silent switch, Focus and the notification permission."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which app is Visual Timer for Kids?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The Visual Timer for Kids app (App Store ID 1537955071) is made by Natalia Jakubczyk-Gajewska, and its website is kidstimer.app. It is a kids timer app in the Apple Kids Category, and it is available on the App Store."
+   }
+  }
+ ]
 }
-</script>
-<script defer src="https://cloud.umami.is/script.js" data-website-id="7370008c-329b-423d-bc8f-f17858c65492"></script>
-<script defer src="https://cdn.telemetrydeck.com/websdk/telemetrydeck.min.js" data-app-id="C8069B87-B2F9-4171-A86E-90D5F369254D"></script>
-<script type="module" src="assets/appstore-click.js"></script>
+  </script>
+  <!-- motion (step 12b): marks the page before the first paint, so the scroll effects have a start state.
+       Without this script, or with reduce motion, nothing is hidden -->
+  <script>if ('IntersectionObserver' in window) document.documentElement.classList.add('js-motion');</script>
+  <style>
+/* ===== Brand: the :root block of the CSS starter in landing/brand.md ===== */
+:root {
+  /* colors */
+  --primary: #ff7a45;
+  --main-action: #ff7a45;
+  --on-main-action: #24344d;
+  --main-action-edge: #e2571f;
+  --action-text: #c2410c;
+  --ink: #24344d;
+  --muted: #54657f;
+  --background: #f5fafe;
+  --surface: #ffffff;
+  --line: #dbe7f2;
+  --sky: #d9edfa;
+  --sky-deep: #bcdff5;
+  --accent: #ffc847;
+  --leaf: #256b49;
+  --dark: #24344d;
+  --on-dark: #ffffff;
+  --on-dark-muted: #c6d4e8;
+
+  /* type */
+  --font-display: "Baloo 2", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+  --display-size: clamp(34px, 5vw, 54px);
+  --h2-size: clamp(26px, 3.4vw, 37px);
+  --h3-size: 20px;
+  --lede-size: 19px;
+  --body-size: 17px;
+  --label-size: 13px;
+  --button-size: 17px;
+
+  /* shape */
+  --rounded-sm: 9px;
+  --rounded-md: 16px;
+  --rounded-lg: 22px;
+  --rounded-xl: 30px;
+  --rounded-full: 9999px;
+
+  /* space */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 48px;
+  --space-section: 80px;
+  --content-width: 1120px;
+
+  /* depth */
+  --shadow: 0 10px 30px rgba(36, 52, 77, 0.10);
+  --button-edge: 0 6px 0;
+}
+
+/* ===== Base: what all sections share. Each selector starts with .lp ===== */
+
+/* page, type and width */
+.lp { margin: 0; font-family: var(--font-body); font-size: var(--body-size); line-height: 1.65; color: var(--ink); background: var(--background); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+.lp *, .lp *::before, .lp *::after { box-sizing: border-box; margin: 0; padding: 0; }
+.lp h1, .lp h2, .lp h3 { font-family: var(--font-display); font-weight: 700; color: var(--ink); }
+.lp h1 { font-size: var(--display-size); line-height: 1.1; letter-spacing: -0.01em; }
+.lp h2 { font-size: var(--h2-size); line-height: 1.15; text-wrap: balance; }
+.lp h3 { font-size: var(--h3-size); line-height: 1.25; }
+/* the large h3 (polish): the chapter titles of Features and the plan names of Pricing share one size,
+   under the 37px section headlines */
+.lp { --h3-large: 30px; }
+.lp a { color: var(--action-text); }
+.lp .wrap { max-width: var(--content-width); margin: 0 auto; padding: 0 var(--space-lg); }
+
+/* the space between sections */
+.lp .section { padding: var(--space-section) 0; }
+
+/* section header: centered, at most 640px of text */
+.lp .section-head { max-width: 640px; margin: 0 auto var(--space-xl); text-align: center; }
+.lp .label { display: block; margin-bottom: var(--space-sm); font: 800 var(--label-size)/1.4 var(--font-body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--leaf); }
+.lp .lede { font-size: var(--lede-size); line-height: 1.55; color: var(--muted); }
+.lp .section-head .lede { margin-top: 12px; text-wrap: balance; }
+
+/* main button, secondary button, the line next to the button */
+.lp .btn { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 15px 28px; border-radius: var(--rounded-full); background: var(--main-action); color: var(--on-main-action); font: 700 var(--button-size)/1.2 var(--font-display); text-decoration: none; box-shadow: var(--button-edge) var(--main-action-edge); transition: transform .12s, box-shadow .12s; }
+.lp .btn:hover { transform: translateY(2px); box-shadow: 0 4px 0 var(--main-action-edge); }
+.lp .btn.secondary { padding: 13px 26px; background: var(--surface); color: var(--ink); border: 2px solid var(--sky-deep); box-shadow: var(--button-edge) var(--sky-deep); }
+.lp .btn.secondary:hover { box-shadow: 0 4px 0 var(--sky-deep); }
+.lp .btn.small { padding: 10px 18px; font-size: 15px; white-space: nowrap; box-shadow: 0 4px 0 var(--main-action-edge); }
+.lp .btn:focus-visible, .lp .logo:focus-visible, .lp nav a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.lp .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 14px; }
+.lp .next-to { font-size: 14px; color: var(--muted); }
+
+/* card and badge */
+.lp .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--rounded-lg); padding: 26px; }
+.lp a.card { display: block; color: var(--ink); text-decoration: none; transition: transform .12s, box-shadow .12s; }
+.lp a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.lp .badge { display: inline-block; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: var(--rounded-md); padding: 10px 14px; font-size: var(--label-size); font-weight: 800; line-height: 1.4; }
+
+/* the logo */
+.lp .logo { display: flex; align-items: center; gap: 10px; min-height: 44px; font: 700 18px/1.2 var(--font-display); color: var(--ink); text-decoration: none; white-space: nowrap; }
+.lp .logo img { width: 36px; height: 36px; border-radius: var(--rounded-sm); display: block; }
+
+@media (max-width: 880px) {
+  .lp .section { padding: 56px 0; }
+  .lp .section-head { margin-bottom: 32px; }
+}
+@media (max-width: 560px) {
+  .lp .logo span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+@media (max-width: 520px) {
+  .lp .btn.small { padding: 10px 14px; font-size: 14px; }
+}
+/* reduce motion: no movement on hover (the hero video and its still picture: see the Visuals block) */
+@media (prefers-reduced-motion: reduce) {
+  .lp .btn, .lp a.card { transition: none; }
+  .lp a.card:hover { transform: none; }
+}
+
+/* ----- Motion (step 12b): small load and scroll effects. Only opacity and transform, each plays one time,
+   at most 16px of movement. All effects use these four values.
+   - data-load="1" to "6": the hero parts and the trust line come in one after the other when the page loads
+     (a CSS animation, no script; done after 0.9s).
+   - data-reveal: an element that comes in when the visitor scrolls to it.
+   - data-reveal-row: a row whose items come in one after the other.
+   The start state is written as "not in yet" and only under .js-motion (set in the head) and
+   prefers-reduced-motion: no-preference; the transition is only on the .in state, so nothing ever fades out.
+   The script at the end of the body adds .in. ----- */
+.lp { --motion-time: 500ms; --motion-ease: cubic-bezier(0.2, 0.7, 0.2, 1); --motion-shift: 16px; --motion-step: 80ms; }
+.lp .nav-links a { transition: color .15s; }
+@keyframes lp-load { from { opacity: 0; transform: translateY(var(--motion-shift)); } }
+@media (prefers-reduced-motion: no-preference) {
+  .lp [data-load] { animation: lp-load var(--motion-time) var(--motion-ease) backwards; }
+  .lp [data-load="2"] { animation-delay: calc(var(--motion-step) * 1); }
+  .lp [data-load="3"] { animation-delay: calc(var(--motion-step) * 2); }
+  .lp [data-load="4"] { animation-delay: calc(var(--motion-step) * 3); }
+  .lp [data-load="5"] { animation-delay: calc(var(--motion-step) * 4); }
+  .lp [data-load="6"] { animation-delay: calc(var(--motion-step) * 5); }
+
+  .js-motion .lp [data-reveal]:not(.in), .js-motion .lp [data-reveal-row]:not(.in) > * { opacity: 0; transform: translateY(var(--motion-shift)); }
+  .js-motion .lp [data-reveal].in, .js-motion .lp [data-reveal-row].in > * { transition: opacity var(--motion-time) var(--motion-ease), transform var(--motion-time) var(--motion-ease); }
+  .js-motion .lp [data-reveal-row].in > :nth-child(2) { transition-delay: calc(var(--motion-step) * 1); }
+  .js-motion .lp [data-reveal-row].in > :nth-child(3) { transition-delay: calc(var(--motion-step) * 2); }
+  .js-motion .lp [data-reveal-row].in > :nth-child(4) { transition-delay: calc(var(--motion-step) * 3); }
+  .js-motion .lp [data-reveal-row].in > :nth-child(5) { transition-delay: calc(var(--motion-step) * 4); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lp .nav-links a { transition: none; }
+}
+
+/* ===== Visuals: the kit that all visuals of the page share. Each selector starts with .lp =====
+   Set by the first visual, the hero (the real app video), on 2026-12-01. brand.md: real app screens and the
+   real app video only, in the navy phone frame; no made-up screens; no red on the page (the reds of the app
+   stay inside its screens); motion slow, and off for reduce motion. Later visuals use these parts:
+   - the phone frame (.phone, below): a 7px ink border, 30px corners (rounded-xl), the one soft shadow, white
+     inside, overflow hidden (the screen gets 23px inner corners). A section sets only its width: hero 272px
+     (232px from 880px down), how-it-works 184 / 168px (from 960px down), features 248 / 216 (from 1100px down)
+     / 168px (from 880px down), final-cta 216 / 200 (from 1100px down) / 184px (from 880px down).
+   - a screen in the frame: the whole screenshot (never cut through the timer disc, except where the page plan
+     says "cropped"), an img with width="1206" height="2622", loading="lazy" and aspect-ratio 1206 / 2622. At
+     most 234px of 1206px wide, so never larger than the file. The rule lives in each section block
+     (.how-it-works-phone img, .features-phone img, .final-cta-phone img).
+   - the video in the frame (.phone video, below): 480 / 1042, muted, looping, with a frame of the same
+     recording as poster and as the .still image; reduce motion hides the video and shows the still (no script).
+   - the shape behind a phone: a circle in a ::before of the stage, sized min(..., 100%) so it never makes a
+     sideways scroll: sky-deep in the hero (.hero-stage::before), sky in Features (.features-stage::before);
+     a sky panel with 16px corners in How it works (.how-it-works-stage).
+   - on the dark band only: a 3px sky-deep ring in place of the soft shadow (.final-cta-phone).
+   - the small crop frame (the one cropped screenshot, Features chapter 04): white surface, 1px line border,
+     16px corners (rounded-md), 6px padding, the soft shadow; the crop inside has 9px corners (rounded-sm)
+     and the aspect ratio of its crop box. It stays in the features block (.features-switch, .features-crop),
+     so its place in the cascade does not change.
+   - no added animation inside a visual: the hero video is the only visual that moves. The load and scroll
+     effects of step 12b (the Motion part of the Base block) move whole blocks, never the content of a screen. */
+
+/* the phone frame, with the video and its still picture (moved here from the Base block, in the same order) */
+.lp .phone { position: relative; border: 7px solid var(--ink); border-radius: var(--rounded-xl); box-shadow: var(--shadow); overflow: hidden; background: var(--surface); }
+.lp .phone video, .lp .phone .still { display: block; width: 100%; aspect-ratio: 480 / 1042; object-fit: cover; }
+.lp .phone .still { display: none; }
+
+/* reduce motion: no JavaScript, so the video is hidden and its still picture shows */
+@media (prefers-reduced-motion: reduce) {
+  .lp .phone video { display: none; }
+  .lp .phone .still { display: block; }
+}
+
+/* ===== nav ===== */
+.lp .nav-bar { position: sticky; top: 0; z-index: 10; background: rgba(245, 250, 254, 0.92); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.lp .nav-bar .wrap { display: flex; align-items: center; gap: var(--space-lg); height: 68px; }
+.lp .nav-links { margin-left: auto; display: flex; gap: var(--space-lg); }
+.lp .nav-links a { color: var(--muted); font-weight: 700; font-size: 15px; text-decoration: none; padding: 10px 0; }
+.lp .nav-links a:hover { color: var(--ink); }
+
+@media (max-width: 880px) {
+  .lp .nav-links { display: none; }
+  .lp .nav-bar .wrap { justify-content: space-between; gap: 12px; }
+}
+/* on a phone the logo is only the 36px icon: its tap area is 44px wide (the icon stays where it is) */
+@media (max-width: 560px) {
+  .lp .nav-bar .logo { min-width: 44px; }
+}
+/* touch screens (881px and wider, where the links show): each link is at least 44px wide to tap
+   ("FAQ" was 30px); the negative margin keeps the links where they are. On such a screen the keyboard focus
+   ring of a nav link is 7px wider on each side than its text. Under 881px the links are hidden, so nothing changes */
+@media (pointer: coarse) {
+  .lp .nav-links a { padding-inline: 7px; margin-inline: -7px; }
+}
+
+/* ===== hero ===== */
+/* polish: 40px under the hero (was 72px), so the trust line sits about 80px under the phone and closes the hero */
+.lp .hero { background: linear-gradient(180deg, var(--sky) 0%, var(--background) 100%); padding: 64px 0 40px; overflow: hidden; }
+.lp .hero .wrap { display: grid; grid-template-columns: 7fr 5fr; gap: var(--space-xl); align-items: center; }
+.lp .hero-hl { display: block; color: var(--action-text); text-wrap: balance; }
+.lp .hero-lede { margin-top: 20px; max-width: 34rem; }
+.lp .hero-cta { margin-top: 28px; }
+.lp .hero-next { margin-top: 20px; }
+.lp .hero-stage { position: relative; display: grid; place-items: center; padding: 12px 0; }
+.lp .hero-stage::before { content: ""; position: absolute; width: min(430px, 100%); aspect-ratio: 1; border-radius: 50%; background: var(--sky-deep); top: 50%; left: 50%; transform: translate(-50%, -50%); }
+.lp .hero-phone { width: 272px; }
+
+@media (max-width: 880px) {
+  .lp .hero { padding: 28px 0 56px; }
+  .lp .hero .wrap { grid-template-columns: 1fr; text-align: center; gap: 28px; }
+  .lp .hero-lede { margin-inline: auto; margin-top: 16px; font-size: 17px; }
+  .lp .hero-cta { margin-top: 24px; justify-content: center; }
+  .lp .hero-next { margin-top: 16px; }
+  .lp .hero-stage { padding-top: 0; }
+  .lp .hero-phone { width: 232px; }
+  .lp .hero-stage::before { width: min(340px, 100%); }
+}
+/* small phones (360px): 20px sides, so the download button stays on one line (it needs about 303px of 312px) */
+@media (max-width: 380px) {
+  .lp .hero-cta .btn:not(.secondary) { padding-inline: 20px; }
+  /* final checks (step 13): the H1 keeps 3 lines at 375px and 360px */
+  .lp h1 { font-size: 32px; }
+}
+
+/* ===== trust-line ===== */
+.lp .trust-line { padding: 28px var(--space-lg); text-align: center; font-weight: 800; }
+.lp .trust-line p { text-wrap: balance; }
+
+/* on a phone: less empty space after the trust line, so it does not float alone */
+@media (max-width: 880px) {
+  .lp .trust-line + .section { padding-top: 32px; }
+}
+
+/* ===== how-it-works ===== */
+/* the jump target of "See how it works" and the nav link: 48px of the 80px top padding hides under the
+   68px sticky nav, so the headline has 32px of air under the nav and the step titles come into view */
+.lp #how-it-works { scroll-margin-top: 20px; }
+.lp .how-it-works-steps { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.lp .how-it-works-card { display: flex; flex-direction: column; padding: 18px 18px 28px; }
+.lp .how-it-works-stage { display: flex; justify-content: center; padding: 28px 0; background: var(--sky); border-radius: var(--rounded-md); }
+.lp .how-it-works-phone { width: 184px; }
+.lp .how-it-works-phone img { display: block; width: 100%; height: auto; aspect-ratio: 1206 / 2622; }
+.lp .how-it-works-body { padding: 0 10px; }
+/* the brand step number: a 46px sunshine circle, with an 8px white ring, half over the sky panel */
+.lp .how-it-works-num { position: relative; display: grid; place-items: center; width: 62px; height: 62px; margin-top: -31px; padding-top: 2px; border: 8px solid var(--surface); border-radius: var(--rounded-full); background: var(--accent); background-clip: padding-box; color: var(--ink); font: 700 22px/1 var(--font-display); }
+.lp .how-it-works-body h3 { margin-top: 10px; text-wrap: balance; }
+.lp .how-it-works-body p { margin-top: 8px; }
+
+/* on a phone the top padding is 32px (after the trust line): 56px + 32px puts the headline 20px under the nav */
+@media (max-width: 880px) {
+  .lp #how-it-works { scroll-margin-top: 56px; }
+}
+
+/* one column under 960px (brand.md): each card holds a phone and a text, so three in a row are too narrow */
+@media (max-width: 960px) {
+  .lp .how-it-works-steps { grid-template-columns: minmax(0, 1fr); max-width: 440px; margin: 0 auto; }
+  .lp .how-it-works-phone { width: 168px; }
+}
+
+/* ===== promise-strip ===== */
+/* a full-width white band with a line above and under it: a different material from the cards above.
+   It has no section padding of its own: the 80px (56px on a phone) bottom padding of How it works is the
+   space above it, and the top padding of the next section is the space under it */
+.lp .promise-strip { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 30px 0; }
+/* one row of four. The items stretch to the row height, so every line between them runs the full height;
+   the text stays at the top. Column 2 is as wide as "No third-party ads" on one line (max-content).
+   At the full content width (1072px, window 1120px and up) the widths were measured with Baloo 2 700 at 18px:
+   text about 154 / 149 / 371 / 127px, so the promises take 2 / 1 / 2 / 2 lines (the third needs 364px) */
+.lp .promise-strip-list { list-style: none; display: grid; grid-template-columns: minmax(0, 1fr) max-content minmax(0, 2.12fr) minmax(0, 0.88fr); }
+.lp .promise-strip-item { display: flex; align-items: flex-start; gap: 12px; padding: 2px 18px; font: 700 18px/1.35 var(--font-display); color: var(--ink); text-wrap: balance; }
+.lp .promise-strip-item + .promise-strip-item { border-left: 1px solid var(--line); }
+.lp .promise-strip-item:first-child { padding-left: 0; }
+.lp .promise-strip-item:last-child { padding-right: 0; }
+/* "third-party" never breaks at its hyphen (Baloo 2 has no non-breaking hyphen, so a span keeps it together) */
+.lp .promise-strip-nowrap { white-space: nowrap; }
+/* the check mark: a leaf circle with a white tick */
+.lp .promise-strip-check { flex: none; position: relative; width: 28px; height: 28px; margin-top: -2px; border-radius: var(--rounded-full); background: var(--leaf); }
+.lp .promise-strip-check::after { content: ""; position: absolute; left: 10px; top: 6px; width: 8px; height: 14px; border: solid var(--on-dark); border-width: 0 3px 3px 0; transform: rotate(45deg); }
+
+/* small laptop (981 to 1119px): 17px text and a narrower third column, so the row is 2 / 1 / 3 / 2 lines
+   all the way down to 981px, and "Works without internet" never breaks into three single words */
+@media (max-width: 1119px) {
+  .lp .promise-strip-list { grid-template-columns: minmax(0, 1fr) max-content minmax(0, 1.65fr) minmax(0, 0.9fr); }
+  .lp .promise-strip-item { font-size: 17px; }
+}
+/* tablet (681 to 980px): the three short promises in one row, the long one on its own row under them,
+   across the full width; no lines between the columns */
+@media (max-width: 980px) {
+  .lp .promise-strip-list { grid-template-columns: minmax(0, 1.2fr) max-content minmax(0, 1fr); gap: 20px 32px; }
+  .lp .promise-strip-item, .lp .promise-strip-item:first-child, .lp .promise-strip-item:last-child { padding: 0; font-size: 18px; }
+  .lp .promise-strip-item + .promise-strip-item { border-left: 0; }
+  .lp .promise-strip-long { grid-column: 1 / -1; order: 4; }
+}
+/* phone (680px and narrower): one clean list, a line between the promises; the band edges keep it from
+   floating. From 680px, not 600px: under about 680px the row of three breaks "Works without internet"
+   into three single words */
+@media (max-width: 680px) {
+  .lp .promise-strip { padding: 10px 0; }
+  .lp .promise-strip-list { grid-template-columns: minmax(0, 1fr); gap: 0; max-width: 440px; margin: 0 auto; }
+  .lp .promise-strip-item, .lp .promise-strip-item:first-child, .lp .promise-strip-item:last-child { padding: 14px 0; font-size: 17px; }
+  .lp .promise-strip-item + .promise-strip-item { border-top: 1px solid var(--line); }
+  .lp .promise-strip-long { grid-column: auto; order: 0; }
+}
+
+/* ===== features ===== */
+/* chapters: text and a whole phone side by side, the side changes with each chapter. Open on the page
+   background (no cards, no band), so it differs from the white cards of How it works and the white
+   promise band above it. Each phone stands on a quiet sky disc */
+.lp .features-list { list-style: none; display: flex; flex-direction: column; gap: 96px; }
+.lp .features-ch { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+.lp .features-ch:nth-child(even) .features-text { order: 2; }
+.lp .features-text { max-width: 480px; }
+/* the chapter number in the label type (leaf), with a short sky-deep rule after it */
+.lp .features-num { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.lp .features-num::after { content: ""; width: 40px; height: 2px; border-radius: 2px; background: var(--sky-deep); }
+.lp .features-text h3 { font-size: min(var(--h2-size), var(--h3-large)); line-height: 1.15; text-wrap: balance; }
+/* the feature names: Base badges in one row */
+.lp .features-feats { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.lp .features-text .lede { margin-top: 18px; }
+/* the disc is sized inside the column (min(..., 100%)), so it never causes a sideways scroll */
+.lp .features-stage { position: relative; display: grid; place-items: center; }
+.lp .features-stage::before { content: ""; position: absolute; width: min(400px, 100%); aspect-ratio: 1; border-radius: 50%; background: var(--sky); top: 50%; left: 50%; transform: translate(-50%, -50%); }
+.lp .features-phone { width: 248px; }
+.lp .features-phone img { display: block; width: 100%; height: auto; aspect-ratio: 1206 / 2622; }
+.lp .features-nowrap { white-space: nowrap; }
+/* chapter 04: the child mode row of Settings in a small white frame over the lower left of the phone
+   (over the meadow of the screenshot, under the disc: the disc, the time and the red lock stay visible).
+   The frame starts 246px left of the stage center, as in the variant, but never left of the stage itself.
+   The crop: the row is x 50 to 1156, y 1527 to 1774 of the 1206 x 2622 file (1106 x 247). The image is
+   1206/1106 = 109.042% of the crop box wide, moved left by 50/1106 = 4.521% and up by 1527/1106 = 138.065%
+   (a top margin in % is a share of the box width), and the box has the ratio 1106 / 247. So it is correct
+   at any frame width */
+.lp .features-switch { position: absolute; left: max(0px, calc(50% - 246px)); bottom: 26%; width: 300px; padding: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--rounded-md); box-shadow: var(--shadow); }
+.lp .features-crop { overflow: hidden; aspect-ratio: 1106 / 247; border-radius: var(--rounded-sm); }
+.lp .features-crop img { display: block; width: 109.042%; max-width: none; height: auto; margin: -138.065% 0 0 -4.521%; }
+/* the one main button of the section, after chapter 05, centered under a line: it closes all five */
+.lp .features-end { max-width: 640px; margin: 96px auto 0; padding-top: 48px; border-top: 1px solid var(--line); text-align: center; }
+.lp .features-end .cta-row { justify-content: center; }
+.lp .features-end .next-to { margin-top: 16px; }
+
+/* 881 to 1100px: still two columns (text + phone), only smaller */
+@media (max-width: 1100px) {
+  .lp .features-list { gap: 80px; }
+  .lp .features-ch { gap: 40px; }
+  .lp .features-phone { width: 216px; }
+  .lp .features-stage::before { width: min(330px, 100%); }
+  .lp .features-switch { width: 260px; left: max(0px, calc(50% - 203px)); }
+}
+/* 880px and narrower: one column, text first, then the phone (168px, as in How it works). From 880px, not
+   760px: under about 880px the text column of two would be narrower than 400px for a long subhead */
+@media (max-width: 880px) {
+  .lp .features-list { gap: 64px; }
+  .lp .features-ch { grid-template-columns: minmax(0, 1fr); gap: 28px; max-width: 480px; margin: 0 auto; width: 100%; }
+  .lp .features-ch:nth-child(even) .features-text { order: 0; }
+  .lp .features-phone { width: 168px; }
+  .lp .features-stage::before { width: min(260px, 100%); }
+  .lp .features-switch { width: 250px; left: 50%; bottom: 24%; transform: translateX(-50%); }
+  .lp .features-end { margin-top: 64px; padding-top: 40px; }
+  /* the chapter titles under the section headline (26 to 30px here): 22px on a phone, 24px at 880px */
+  .lp .features-text h3 { font-size: clamp(22px, 2.75vw, 24px); }
+}
+/* chapter 03 (four badges): two and two, never three and one. At 881 to 1100px the text column (397 to
+   506px) is narrower than the four badges in one row (65 + 116 + 110 + 108 + 3 x 8 = 423px), so the list
+   is at most 280px wide: two fit (189 and 226px), three do not (307px) */
+@media (min-width: 881px) and (max-width: 1100px) {
+  .lp .features-feats-pairs { max-width: 280px; }
+}
+/* phone (520px and narrower): tighter badges, the brand 13px bold text kept: 8px 12px padding, 6px gap.
+   Chapter 01 (76 + 124 + 158 + 2 x 6 = about 370px) does not fit the 342px column of a 390px phone and
+   shows 2 + 1 (accepted). Chapter 03 (61 + 112 + 106 + 104): its list is at most 250px wide, so two fit
+   (179 and 216px) and three do not (291px): 2 + 2 */
+@media (max-width: 520px) {
+  .lp .features-feats { gap: 6px; }
+  .lp .features-feats .badge { padding: 8px 12px; }
+  .lp .features-feats-pairs { max-width: 250px; }
+}
+
+/* ===== comparison ===== */
+/* a real table in a white card with 16px corners (brand.md): the head row in sky, our column in bold ink
+   with a leaf check before its name, the "Without" column muted (5.6:1 on white). No red, no cross.
+   Features ends on the same background, so a full-width line marks the edge (polish): one section space
+   (80px, 56px on a phone) above the line, from Features, and one under it, from this section */
+.lp #features + #comparison { border-top: 1px solid var(--line); }
+.lp .comparison-title { text-wrap: balance; }
+/* visually hidden, still read by a screen reader */
+.lp .comparison-sr { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* "third-party" never breaks at its hyphen (as in the promise strip and Features) */
+.lp .comparison-nowrap { white-space: nowrap; }
+/* the leaf check before our column name: the check of the promise strip, at 26px */
+.lp .comparison-check { position: relative; flex: none; display: inline-block; width: 26px; height: 26px; border-radius: var(--rounded-full); background: var(--leaf); }
+.lp .comparison-check::after { content: ""; position: absolute; left: 9px; top: 5px; width: 7px; height: 13px; border: solid var(--on-dark); border-width: 0 3px 3px 0; transform: rotate(45deg); }
+.lp .comparison-card { position: relative; max-width: 1040px; margin: 0 auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--rounded-md); overflow: hidden; }
+.lp .comparison-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.lp .comparison-table th, .lp .comparison-table td { text-align: left; vertical-align: top; padding: 22px 24px; }
+/* the head row: sky. Widths 24 / 40 / 36 % */
+.lp .comparison-table thead th { background: var(--sky); padding: 16px 24px; vertical-align: middle; font: 700 18px/1.3 var(--font-display); color: var(--ink); }
+.lp .comparison-table thead .comparison-corner { width: 24%; }
+.lp .comparison-table thead .comparison-with { width: 40%; }
+.lp .comparison-table thead .comparison-without { width: 36%; color: var(--muted); }
+.lp .comparison-head { display: flex; align-items: center; gap: 10px; text-wrap: balance; }
+/* the rows: a line between them, the row name in Baloo 2, our column bold ink, the other muted */
+.lp .comparison-table tbody tr { border-top: 1px solid var(--line); }
+.lp .comparison-table tbody th { font: 700 18px/1.35 var(--font-display); color: var(--ink); text-wrap: balance; }
+.lp .comparison-table tbody td.comparison-with { font-weight: 700; color: var(--ink); }
+/* polish: a soft sky tint behind our column, only where the table has columns */
+@media (min-width: 881px) {
+  .lp .comparison-table tbody td.comparison-with { background: color-mix(in srgb, var(--sky) 40%, var(--surface)); }
+}
+.lp .comparison-table tbody td.comparison-without { color: var(--muted); }
+/* the answers: no last word alone on its last line ("… the / numbers."); the row names keep balance */
+.lp .comparison-table tbody td { text-wrap: pretty; }
+
+/* 881 to 1100px: still three columns. Text widths (Nunito 17px): our column about 284px at 881px and
+   367px at 1100px, so the longest answers take 4 lines up to about 970px and 3 lines above (never more
+   than 4); "Without" about 251 to 326px, 3 lines at most; the row names 151 to 201px, 2 lines at most */
+
+/* 681 to 880px: the row name on its own line across the card, the two answers side by side under it,
+   under the two column names of the head row (the empty first head cell is hidden, still read).
+   The layout changes with CSS only; the ARIA table roles in the markup keep the table meaning */
+@media (max-width: 880px) {
+  .lp .comparison-table, .lp .comparison-table thead, .lp .comparison-table tbody { display: block; }
+  .lp .comparison-table tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .lp .comparison-table thead .comparison-corner { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+  .lp .comparison-table thead .comparison-with, .lp .comparison-table thead .comparison-without { width: auto; padding: 14px 22px; }
+  .lp .comparison-table tbody th { grid-column: 1 / -1; padding: 22px 22px 8px; }
+  .lp .comparison-table tbody td { padding: 0 22px 22px; }
+}
+/* phone (680px and narrower): each row is one block. The head row is hidden (still read), and each answer
+   gets its column name as a small label: leaf for ours, muted for "Without". The plain content line comes
+   first: a browser that does not know the alt-text syntax (/ "") drops only the second line and keeps the
+   label; where it is known, a screen reader does not hear the column name twice */
+@media (max-width: 680px) {
+  .lp .comparison-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .lp .comparison-table tr { display: block; padding: 22px 18px; }
+  .lp .comparison-table tbody tr:first-child { border-top: 0; }
+  .lp .comparison-table tbody th, .lp .comparison-table tbody td { display: block; padding: 0; }
+  .lp .comparison-table tbody th { margin-bottom: 12px; font-size: 19px; }
+  .lp .comparison-table tbody td + td { margin-top: 14px; }
+  .lp .comparison-table tbody td::before { content: attr(data-label); content: attr(data-label) / ""; display: block; margin-bottom: 2px; font: 800 var(--label-size)/1.4 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; text-wrap: balance; }
+  .lp .comparison-table tbody td.comparison-with::before { color: var(--leaf); }
+  .lp .comparison-table tbody td.comparison-without::before { color: var(--muted); }
+}
+
+/* ===== testimonials ===== */
+/* five real App Store quotes in white cards (brand.md) on a full-width sky band: a different material from
+   the white table card above and from the white pricing cards below. The three shorter quotes share the
+   top row, the two long ones sit under them in two wide cards, so each row holds quotes of a similar length.
+   The band has its own section padding (80px, 56px on a phone): the Comparison above ends with its 80px
+   (56px) bottom padding on the page background, so the space between the table card and the band edge is
+   one section space, and the space between the band edge and the headline is one more, inside the sky.
+   The cards are not links: no hover lift */
+.lp .testimonials { background: var(--sky); }
+/* the long headline: balanced lines, "App Store" kept together with a non-breaking space in the markup */
+.lp .testimonials-title { text-wrap: balance; }
+.lp .testimonials-list { list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-lg); max-width: 1040px; margin: 0 auto; }
+.lp .testimonials-item { grid-column: span 2; display: flex; }
+.lp .testimonials-item-wide { grid-column: span 3; }
+/* the card: the Base card. The quote fills the card, so the source line sits at the bottom of each card,
+   at the same height across a row (the items of a grid row stretch to the same height) */
+.lp .testimonials-card { display: flex; flex-direction: column; width: 100%; padding: 26px 28px 24px; }
+/* the decorative quotation mark: one SVG symbol (two round "6" shapes), aria-hidden, in sunshine (polish; was sky-deep) */
+.lp .testimonials-mark { display: block; width: 40px; height: 30px; margin-bottom: 14px; fill: currentColor; color: var(--accent); }
+.lp .testimonials-quote { flex: 1 0 auto; }
+.lp .testimonials-quote p { max-width: 640px; text-wrap: pretty; }
+/* the source line: the Name line of the prototype, 15px bold, muted (5.6:1 on the white card) */
+.lp .testimonials-source { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line); font: 700 15px/1.45 var(--font-body); color: var(--muted); text-wrap: balance; }
+
+/* 881 to 1100px: two columns. The parent quote across the full width (it fits on one line),
+   then the reviewer next to the teacher, then the early childhood center next to the therapist */
+@media (max-width: 1100px) {
+  .lp .testimonials-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lp .testimonials-item, .lp .testimonials-item-wide { grid-column: auto; }
+  .lp .testimonials-item:first-child { grid-column: 1 / -1; }
+}
+/* 880px and narrower: one column, at most 640px wide, centered */
+@media (max-width: 880px) {
+  .lp .testimonials-list { grid-template-columns: minmax(0, 1fr); max-width: 640px; margin: 0 auto; gap: var(--space-md); }
+  .lp .testimonials-item:first-child { grid-column: auto; }
+}
+@media (max-width: 680px) {
+  .lp .testimonials-card { padding: 22px 22px 20px; }
+  .lp .testimonials-mark { width: 32px; height: 24px; margin-bottom: 10px; }
+  .lp .testimonials-source { margin-top: 16px; padding-top: 12px; }
+}
+
+/* ===== pricing ===== */
+/* brand.md as it is (two white cards, the Premium card with a 2px sky-deep border), in the shape of the
+   rows layout: one full row per plan, Free first, at most 1040px wide. On the left a sky panel (the panel of
+   the How it works cards) holds the plan name, the price line and the action; the list is on the white part
+   on the right. The markup keeps the order of prototype.md (name, price line, list, paragraph, action);
+   grid areas place the action on the panel. In the Free list a thin line and a calm "i" mark show where the
+   free version stops. The section starts on the page background after the sky band of Testimonials, with
+   its normal section padding: band edge to headline is one section space (80px, 56px on a phone).
+   The jump target of the nav link "Pricing": 20px + the 80px top padding - the 68px sticky nav puts the
+   headline 32px under the nav (as How it works) */
+.lp #pricing { scroll-margin-top: 20px; }
+/* the long headline in balanced lines, never one word alone on the last line */
+.lp .pricing-title { text-wrap: balance; }
+/* "third-party" never breaks at its hyphen (Baloo 2 and Nunito have no non-breaking hyphen) */
+.lp .pricing-nowrap { white-space: nowrap; }
+.lp .pricing-plans { display: flex; flex-direction: column; gap: var(--space-lg); max-width: 1040px; margin: 0 auto; }
+.lp .pricing-plan { position: relative; display: grid; grid-template-columns: 400px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 36px; padding: 12px 0 12px 12px; }
+.lp .pricing-plan::before { content: ""; position: absolute; left: 12px; top: 12px; bottom: 12px; width: 400px; border-radius: var(--rounded-md); background: var(--sky); }
+.lp .pricing-plan > * { position: relative; }
+.lp .pricing-free { grid-template-areas: "head list" "foot list"; }
+/* the 2px border takes 1px more: 1px less padding, so the panel and the text sit as in the Free card.
+   Three rows, so the action starts right under the price line (as in the Free card), not under the list:
+   the list spans rows 1 and 2 (row 1 keeps the height of the name and the price line; the rest of the
+   list height goes to row 2), the action spans rows 2 and 3, the paragraph sits in row 3 under the list */
+.lp .pricing-premium { grid-template-rows: auto auto 1fr; grid-template-areas: "head list" "foot list" "foot note"; border: 2px solid var(--sky-deep); padding: 11px 0 11px 11px; }
+.lp .pricing-premium::before { left: 11px; top: 11px; bottom: 11px; }
+.lp .pricing-head { grid-area: head; padding: 28px 28px 0; }
+.lp .pricing-name { font-size: var(--h3-large); line-height: 1.1; }
+.lp .pricing-price { margin-top: 6px; font: 600 20px/1.35 var(--font-display); color: var(--ink); text-wrap: balance; }
+/* the plan list: a mark, then the text; no last word alone on a line. 961 to 1100px the list column is
+   431 to 558px wide (397 to 524px of text after the mark); 558px from 1101px up */
+.lp .pricing-list { grid-area: list; align-self: start; list-style: none; display: flex; flex-direction: column; gap: 12px; padding: 30px 32px 28px 0; }
+.lp .pricing-list li { display: flex; align-items: flex-start; gap: 12px; text-wrap: pretty; }
+.lp .pricing-premium .pricing-list { padding-bottom: 0; }
+/* the check mark: the leaf circle of the promise strip, at 22px, centered on the first line (28px) */
+.lp .pricing-check { flex: none; position: relative; width: 22px; height: 22px; margin-top: 3px; border-radius: var(--rounded-full); background: var(--leaf); }
+.lp .pricing-check::after { content: ""; position: absolute; left: 7.5px; top: 4px; width: 6px; height: 11px; border: solid var(--on-dark); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+/* the limit: under a thin line, with the calm mark: a muted ring with a small "i" (13px, the smallest size
+   of the page; decorative, aria-hidden) */
+.lp .pricing-limit { margin-top: 4px; padding-top: 16px; border-top: 1px solid var(--line); }
+.lp .pricing-info { flex: none; display: grid; place-items: center; width: 22px; height: 22px; margin-top: 3px; border: 2px solid var(--muted); border-radius: var(--rounded-full); color: var(--muted); font: 800 13px/1 var(--font-body); }
+/* the long Premium paragraph: body size, 17px muted (5.3:1 on white), under a thin line, at most 640px */
+.lp .pricing-note { grid-area: note; align-self: start; max-width: 640px; margin: 22px 32px 28px 0; padding-top: 18px; border-top: 1px solid var(--line); font-size: 17px; line-height: 1.65; color: var(--muted); text-wrap: pretty; }
+/* the action right under the price line, across the panel (the panel text is 344px wide: the download
+   button needs about 331px and stays on one line). In both cards the head has no bottom padding and the
+   action 28px top padding, so the gap from the price line to the button is 28px in both; the empty sky of
+   a taller card sits under the action. The line under the download button sits on the sky panel:
+   muted on sky is 4.9:1, fine for 14px. "See how it works" is the white secondary pill with ink text */
+.lp .pricing-foot { grid-area: foot; align-self: start; padding: 28px; }
+.lp .pricing-btn { width: 100%; justify-content: center; text-align: center; }
+.lp .pricing-next { margin-top: 14px; text-align: center; text-wrap: balance; }
+
+/* on a phone: 40px + the 56px top padding - the 68px nav puts the headline 28px under the nav */
+@media (max-width: 880px) {
+  .lp #pricing { scroll-margin-top: 40px; }
+  /* the plan names under the section headline (26 to 30px here), not bigger than it: 24px */
+  .lp .pricing-name { font-size: 24px; }
+}
+/* 960px and narrower: one card under the other, at most 600px wide; the sky panel holds only the name
+   and the price line, at the top of the card; then the list, the paragraph and the action under them */
+@media (max-width: 960px) {
+  .lp .pricing-plans { max-width: 600px; }
+  .lp .pricing-plan { display: flex; flex-direction: column; padding: 10px; }
+  .lp .pricing-premium { padding: 9px; }
+  .lp .pricing-plan::before { display: none; }
+  .lp .pricing-head { padding: 22px; border-radius: var(--rounded-md); background: var(--sky); }
+  .lp .pricing-list, .lp .pricing-premium .pricing-list { padding: 22px 14px 0; }
+  .lp .pricing-note { margin: 22px 14px 0; }
+  .lp .pricing-foot { align-self: stretch; padding: 26px 14px 14px; }
+}
+@media (max-width: 680px) {
+  .lp .pricing-head { padding: 20px; }
+  .lp .pricing-list, .lp .pricing-premium .pricing-list { padding: 20px 10px 0; }
+  .lp .pricing-note { margin: 20px 10px 0; }
+  /* 4px at the sides (not 10px): 12px more room, so the download button stays on one line at 390px */
+  .lp .pricing-foot { padding: 24px 4px 12px; }
+  /* 16px button sides (not 28px): the download button needs about 295px; it has 297px at 375px and 312px
+     at 390px, one line on both */
+  .lp .pricing-btn { padding-inline: 16px; }
+}
+
+/* ===== faq ===== */
+/* the white FAQ items of brand.md (16px corners, the question in h3 type, a plus in action-text that turns
+   into a minus) on a full-width sky band, the material of Testimonials: different from the white plan cards
+   above. The band has its own section padding (80px, 56px on a phone): Pricing ends with its 80px (56px)
+   bottom padding on the page background, so the last plan card to the band edge is one section space, and
+   the band edge to the headline one more, inside the sky. Headline to the first items: 48px (32px).
+   The jump target of the nav link "FAQ": 20px + the 80px top padding - the 68px sticky nav puts the headline
+   32px under the nav (as Pricing); on a phone 40px + 56px - 68px = 28px.
+   From 961px two separate column lists (questions 1 to 9, then 10 to 17), not CSS columns: opening a
+   question pushes down only the questions under it in its own column, the other column does not move, and
+   the reading order of the code (keyboard, screen reader) stays 1 to 17. All questions start closed.
+   Every answer is in the HTML (details, no JavaScript), so Google and AI assistants read it */
+.lp .faq { background: var(--sky); scroll-margin-top: 20px; }
+/* the headline in balanced lines: never "download" alone on the last line */
+.lp .faq-title { text-wrap: balance; }
+/* "third-party", "time's-up", "2-minute", "ages 6–8", "4+ rating" and the family name never break inside
+   (Baloo 2 and Nunito have no non-breaking hyphen) */
+.lp .faq-nowrap { white-space: nowrap; }
+/* two columns of 508px at full width (444px at 961px); the columns start at the top (align-items: start),
+   so with 9 questions on the left and 8 on the right the right column simply ends one row earlier.
+   12px between the items in both columns, 24px between the columns */
+.lp .faq-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; align-items: start; max-width: 1040px; margin: 0 auto; }
+.lp .faq-col { display: flex; flex-direction: column; gap: 12px; }
+.lp .faq-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--rounded-md); transition: border-color .15s; }
+.lp .faq-item[open] { border-color: var(--sky-deep); }
+/* the question row: a <summary> with an <h3> inside (valid HTML: a summary may hold one heading). The whole
+   row is the tap target: 19px + 25px (one line of h3) + 19px, at least 64px. display: block takes away the
+   list-item marker in Chrome and Firefox, list-style and ::marker do it for the rest,
+   ::-webkit-details-marker for Safari */
+.lp .faq-q { position: relative; display: block; list-style: none; cursor: pointer; min-height: 64px; padding: 19px 68px 19px 24px; border-radius: var(--rounded-md); }
+.lp .faq-q::-webkit-details-marker { display: none; }
+.lp .faq-q::marker { content: ""; }
+.lp .faq-q h3 { text-wrap: balance; }
+.lp .faq-q:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+/* the sign: a 32px sky disc with two bars drawn in CSS, in action-text (never tangerine). The upright bar
+   turns flat when the item opens, so the plus becomes a minus. It sits in the middle of the row, at the right */
+.lp .faq-sign { position: absolute; top: 50%; right: 18px; width: 32px; height: 32px; margin-top: -16px; border-radius: var(--rounded-full); background: var(--sky); transition: background-color .15s; }
+.lp .faq-sign::before, .lp .faq-sign::after { content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 2.5px; margin: -1.25px 0 0 -7px; border-radius: 2px; background: var(--action-text); transition: transform .2s ease; }
+.lp .faq-sign::after { transform: rotate(90deg); }
+.lp .faq-item[open] > .faq-q .faq-sign::after { transform: rotate(0deg); }
+.lp .faq-q:hover .faq-sign { background: var(--sky-deep); }
+/* the answer: body type (17px) in ink, lines at most 640px, no last word alone on a line */
+.lp .faq-answer { padding: 0 24px 24px; }
+.lp .faq-answer p { max-width: 640px; text-wrap: pretty; }
+/* the links in the answers (two sources, one guide): action-text with an underline, 5.2:1 on the white
+   items. Only titles are linked, so no long URL is ever visible, and the words wrap at 360px */
+.lp .faq-answer a { color: var(--action-text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.lp .faq-answer a:hover { text-decoration-thickness: 2px; }
+.lp .faq-answer a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 3px; }
+
+/* 960px and narrower: one column of at most 760px, 1 to 17 in order (the two lists one under the other,
+   12px apart, as the items) */
+@media (max-width: 960px) {
+  .lp .faq-cols { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
+}
+@media (max-width: 880px) {
+  .lp .faq { scroll-margin-top: 40px; }
+}
+@media (max-width: 680px) {
+  .lp .faq-cols, .lp .faq-col { gap: 10px; }
+  .lp .faq-q { padding: 16px 58px 16px 18px; }
+  .lp .faq-sign { right: 14px; width: 30px; height: 30px; margin-top: -15px; }
+  .lp .faq-answer { padding: 0 18px 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lp .faq-item, .lp .faq-sign, .lp .faq-sign::after { transition: none; }
+}
+
+/* ===== guides ===== */
+/* brand.md: a two-column list of links on the page background, an emoji, the title in ink, a small arrow in
+   action-text, a 1px line between the rows. No boxes: a different material from the white items on the
+   sky band of the FAQ above and from the dark Final CTA band below. The section starts on the page
+   background with its normal padding: the FAQ band ends with its own 80px (56px) bottom padding inside the
+   sky, so band edge to headline is one section space (80px, 56px on a phone), headline to the list 48px
+   (32px), the last row of the left column to the section end 80px (56px).
+   One list, read 1 to 13: the grid fills the left column first (7 rows), then the right one (6 rows), so
+   the right column simply ends one row earlier, as in the FAQ. The grid rows are shared, so a row with a
+   two-line title on one side keeps the lines of both columns level. The titles are links, not headings:
+   the h2 is the only heading of the section.
+   The jump target of the footer link "Guides": as the FAQ, 20px (40px under 880px) of scroll margin */
+.lp #guides { scroll-margin-top: 20px; }
+.lp .guides-title { text-wrap: balance; }
+.lp .guides-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(7, auto); grid-auto-flow: column; column-gap: 48px; max-width: 1040px; margin: 0 auto; }
+/* a 1px line under each row, and over the first row of each column */
+.lp .guides-item { border-bottom: 1px solid var(--line); }
+.lp .guides-item:nth-child(1), .lp .guides-item:nth-child(8) { border-top: 1px solid var(--line); }
+/* the whole row is the link: at least 56px high (52px on a phone). Its name is the title only: the emoji
+   and the arrow are aria-hidden */
+.lp .guides-link { display: flex; align-items: center; gap: 14px; min-height: 56px; height: 100%; padding: 12px 6px 12px 4px; border-radius: var(--rounded-sm); color: var(--ink); text-decoration: none; font: 700 18px/1.3 var(--font-display); }
+/* the emoji in a fixed 32px box, so the titles line up even if one glyph is narrower (♾️ is U+267E with
+   the emoji variation selector U+FE0F; the emoji fonts come first, so it never falls back to a text glyph) */
+.lp .guides-emoji { flex: none; width: 32px; text-align: center; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; font-size: 24px; line-height: 1; }
+.lp .guides-text { flex: 1; min-width: 0; text-wrap: balance; }
+/* a small chevron in action-text (4.9:1 on the page background), drawn in CSS: "this goes somewhere" */
+.lp .guides-arrow { flex: none; width: 10px; height: 10px; margin-right: 4px; border: solid var(--action-text); border-width: 2.5px 2.5px 0 0; transform: rotate(45deg); transition: transform .15s; }
+/* hover: the title turns action-text with an underline, the arrow moves 3px; no lift, the rows are not cards */
+.lp .guides-link:hover .guides-text { color: var(--action-text); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.lp .guides-link:hover .guides-arrow { transform: translateX(3px) rotate(45deg); }
+.lp .guides-link:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+/* "2-Minute" never breaks at its hyphen (Baloo 2 has no non-breaking hyphen) */
+.lp .guides-nowrap { white-space: nowrap; }
+
+@media (max-width: 880px) {
+  .lp #guides { scroll-margin-top: 40px; }
+}
+/* 821 to 960px: still two columns, 17px titles, 32px between the columns: each column at least about 370px
+   (at 821px: 773px of content - 32px = 2 x 370px; titles about 290px wide) */
+@media (max-width: 960px) {
+  .lp .guides-list { column-gap: 32px; }
+  .lp .guides-link { font-size: 17px; gap: 12px; }
+}
+/* 820px and narrower (brand.md: card rows are 1 column under 820px): one column of 13 rows, at most 560px
+   wide. The two columns become one list with no double line and no extra gap at the join between 7 and 8
+   (8 loses its top line) */
+@media (max-width: 820px) {
+  .lp .guides-list { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-flow: row; max-width: 560px; }
+  .lp .guides-item:nth-child(8) { border-top: 0; }
+}
+/* phone (680px and narrower): 52px rows, a 28px emoji box */
+@media (max-width: 680px) {
+  .lp .guides-link { min-height: 52px; padding: 10px 4px; }
+  .lp .guides-emoji { width: 28px; font-size: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lp .guides-arrow { transition: none; }
+  .lp .guides-link:hover .guides-arrow { transform: rotate(45deg); }
+}
+
+/* ===== final-cta ===== */
+/* brand.md: the dark band (navy, 22px corners, white headline, on-dark-muted text, the main button, a
+   sunshine circle at 28% and a tangerine circle at 20% in two corners), inside the content width. Text on the left, the
+   whole "time's up" phone on the right. Guides above ends with its own 80px (56px on a phone) bottom padding
+   on the page background, so the band starts right away (no top padding here); 80px (56px) under the band
+   to the footer line. The download button is the only tangerine element of the band; the 20% tangerine
+   circle is the brand's own decoration */
+.lp .final-cta { padding: 0 0 var(--space-section); }
+.lp .final-cta-band { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 56px; padding: 56px 88px 56px 72px; border-radius: var(--rounded-lg); background: var(--dark); color: var(--on-dark); }
+/* the two soft circles: decoration only (aria-hidden), behind everything (z-index -1 inside the isolated
+   band), clipped by the band and its 22px corners. At 1440px the sunshine circle reaches about 150px up from
+   the band bottom, the text ends about 180px up; the tangerine circle sits behind the phone */
+.lp .final-cta-circle { position: absolute; z-index: -1; border-radius: var(--rounded-full); pointer-events: none; }
+.lp .final-cta-circle-sun { width: 300px; height: 300px; left: -120px; bottom: -150px; background: var(--accent); opacity: 0.28; }
+.lp .final-cta-circle-tan { width: 360px; height: 360px; right: -110px; top: -130px; background: var(--primary); opacity: 0.20; }
+/* the headline: white (12.6:1 on navy), balanced, "pick&nbsp;first?" in the markup, so "first?" never stands alone */
+.lp .final-cta-band h2 { max-width: 560px; color: var(--on-dark); text-wrap: balance; }
+.lp .final-cta-row { margin-top: 28px; }
+.lp .final-cta-band .btn { text-align: center; }
+/* the ink focus ring of the Base would vanish on navy: white here */
+.lp .final-cta-band .btn:focus-visible { outline-color: var(--on-dark); }
+/* the line next to the button: on-dark-muted (8.4:1 on navy), never muted */
+.lp .final-cta-band .next-to { margin-top: 18px; color: var(--on-dark-muted); }
+/* brand.md: on the dark band only, the navy phone frame gets a 3px sky-deep ring */
+.lp .final-cta-phone { width: 216px; box-shadow: 0 0 0 3px var(--sky-deep); }
+.lp .final-cta-phone img { display: block; width: 100%; height: auto; aspect-ratio: 1206 / 2622; }
+
+/* polish: on wide screens the text and the phone sit closer and the pair is centered in the band */
+@media (min-width: 1101px) {
+  .lp .final-cta-band { grid-template-columns: minmax(0, 400px) auto; justify-content: center; column-gap: 120px; }
+}
+/* 881 to 1100px: still text + phone, a little tighter. The sunshine circle moves 10px left and 20px down, so
+   it stays about 25px under the line next to the button (the band is shorter here, 200px phone) */
+@media (max-width: 1100px) {
+  .lp .final-cta-band { column-gap: 40px; padding: 48px 56px 48px 48px; }
+  .lp .final-cta-phone { width: 200px; }
+  .lp .final-cta-circle-sun { left: -130px; bottom: -170px; }
+}
+/* 880px and narrower: text first, centered, then the whole phone (184px, as in How it works), as the hero.
+   The phone sits 40px above the band bottom, never cut. The small circles stay in the corners: the
+   tangerine one reaches at most 20px in from the right edge at the headline's top, so it never sits under it */
+@media (max-width: 880px) {
+  .lp .final-cta { padding-bottom: 56px; }
+  .lp .final-cta-band { grid-template-columns: minmax(0, 1fr); row-gap: 32px; justify-items: center; text-align: center; padding: 44px 20px 40px; }
+  .lp .final-cta-row { justify-content: center; }
+  .lp .final-cta-phone { width: 184px; }
+  .lp .final-cta-circle-sun { width: 180px; height: 180px; left: -90px; bottom: -90px; }
+  .lp .final-cta-circle-tan { width: 160px; height: 160px; right: -90px; top: -110px; }
+}
+/* phone: 16px button sides (the button needs about 295px) and 12px band sides, so the button has 318px at
+   390px and 303px at 375px: one line on both (two lines at 360px, 288px, accepted) */
+@media (max-width: 560px) {
+  .lp .final-cta-band { padding-inline: 12px; }
+  .lp .final-cta-band .btn { padding-inline: 16px; }
+}
+/* 680px and narrower: the headline is at most 400px wide, so it takes two balanced lines. As one line (about
+   525 to 580px windows) its "?" ran into the tangerine corner circle */
+@media (max-width: 680px) {
+  .lp .final-cta-band h2 { max-width: 400px; }
+}
+
+/* ===== footer ===== */
+/* brand.md: the page background, a line above it, links in muted (5.6:1 on the page background). A landmark
+   after </main>, no heading. Left-aligned with the band above. Row 1: page links · legal · contact; row 2:
+   more from us; then the legal line. The "·" between the parts: aria-hidden spans inside a group, a CSS dot
+   (with empty alt text) between the groups. Each link is at least 44px high; hover and focus: an underline,
+   focus also a 3px ink ring */
+.lp .footer { border-top: 1px solid var(--line); padding: 20px 0 40px; font-size: 15px; line-height: 1.4; color: var(--muted); }
+.lp .footer-list { list-style: none; display: flex; flex-wrap: wrap; align-items: center; column-gap: 12px; }
+.lp .footer-list > li { display: flex; flex-wrap: wrap; align-items: center; column-gap: 12px; }
+.lp .footer-list > li + li::before { content: "·"; content: "·" / ""; }
+.lp .footer-list > .footer-more { flex-basis: 100%; }
+.lp .footer-list > .footer-more::before { content: none; }
+.lp .footer-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-weight: 700; text-decoration: none; border-radius: 4px; }
+.lp .footer-link:hover, .lp .footer-link:focus-visible { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.lp .footer-link:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.lp .footer-label { display: inline-flex; align-items: center; min-height: 44px; }
+/* the long address may break anywhere on a very narrow screen (no sideways scroll at 320px) */
+.lp .footer-mail { overflow-wrap: anywhere; }
+.lp .footer-sep { color: var(--muted); }
+/* the legal line of the live footer: its own small paragraph under the rows, 14px muted, left-aligned.
+   16px above it (about 28px from the last link text, which sits in a 44px row), the footer padding under it */
+.lp .footer-legal { margin-top: 16px; font-size: 14px; line-height: 1.5; color: var(--muted); text-wrap: balance; }
+.lp .footer-nowrap { white-space: nowrap; }
+
+/* one group per row from 960px down, so a row never starts with a dot */
+@media (max-width: 960px) {
+  .lp .footer-list { flex-direction: column; align-items: flex-start; }
+  .lp .footer-list > li + li::before { content: none; }
+  .lp .footer-list > .footer-more { flex-basis: auto; }
+}
+/* the last group (about 530px) is longer than a narrow window: from 680px down its dots go and the links
+   wrap with a 16px gap, so no row starts or ends with a dot */
+@media (max-width: 680px) {
+  .lp .footer-more { column-gap: 16px; }
+  .lp .footer-more .footer-sep { display: none; }
+}
+/* 1100px and narrower: 6px between the rows of links, so two 44px tap areas never touch */
+@media (max-width: 1100px) {
+  .lp .footer-list, .lp .footer-list > li { row-gap: 6px; }
+}
+@media (max-width: 560px) {
+  .lp .footer { padding: 16px 0 32px; }
+}
+  </style>
+  <!-- measurement (step 14): the same three tags as the other pages of the site (README.md, Analytics).
+       Umami and the TelemetryDeck Web SDK count page views; assets/appstore-click.js sends "appstore-click"
+       (the 5 App Store buttons, place = data-umami-event-position) and, because <body> has
+       data-td-sections, "section-view" one time for each section that comes on screen. -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="7370008c-329b-423d-bc8f-f17858c65492"></script>
+  <script defer src="https://cdn.telemetrydeck.com/websdk/telemetrydeck.min.js" data-app-id="C8069B87-B2F9-4171-A86E-90D5F369254D"></script>
+  <script type="module" src="assets/appstore-click.js"></script>
 </head>
-<body>
-
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="/">
-      <img src="assets/icon.png" alt="Visual Timer for Kids app icon" width="36" height="36" onerror="vtkMiss(this,'icon',0)">
-      Visual Timer for Kids
-    </a>
-    <nav aria-label="Main">
-      <a href="#at-a-glance">At a glance</a>
-      <a href="#screenshots">Screenshots</a>
-      <a href="#how-it-works">How it works</a>
-      <a href="#guides">Guides</a>
-      <a href="best-visual-timer-apps-adhd-autism.html">Compare apps</a>
-      <a href="#faq">FAQ</a>
-      <a class="btn" href="https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&ct=webnew&mt=8" data-umami-event="appstore-click" data-umami-event-position="nav">Get the app</a>
-    </nav>
-  </div>
-</header>
-
-<!-- HERO -->
-<section class="hero" id="top">
-  <div class="wrap">
-    <div class="hero-copy">
-      <p class="eyebrow">Free on iPhone &amp; iPad</p>
-      <h1>The visual timer for kids that turns waiting into <span class="hl">watching a picture appear</span></h1>
-      <p class="lead">“Five more minutes” means nothing to a child — until they can see it. As the visual countdown runs, a picture is slowly revealed, so kids understand time, finish tasks and switch activities without the battle.</p>
-      <div class="row">
-        <a class="btn" href="https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&ct=webnew&mt=8" data-umami-event="appstore-click" data-umami-event-position="hero">⬇ Download free on the App&nbsp;Store</a>
-        <a class="btn ghost" href="#how-it-works">See how it works</a>
+<body class="lp" data-td-sections>
+  <!-- 1. Nav -->
+  <header id="nav" class="nav-bar">
+    <div class="wrap">
+      <a class="logo" href="/"><img src="images/icon-72.png" alt="" width="36" height="36"><span>Visual Timer for Kids</span></a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#how-it-works">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn small" href="https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&amp;ct=webnew&amp;mt=8" data-umami-event="appstore-click" data-umami-event-position="nav">⬇ Download free on the App&nbsp;Store</a>
+    </div>
+  </header>
+  <main>
+    <!-- 2. Hero · split -->
+    <section id="hero" class="hero" data-flow="visual-right" data-bg="sky">
+      <div class="wrap">
+        <div>
+          <h1 data-load="1">Visual Timer for&nbsp;Kids: <span class="hero-hl">a picture appears as time runs down</span></h1>
+          <p class="lede hero-lede" data-load="2">A countdown timer for iPhone and iPad. Even a child too young to read a clock can see how much time is left. For leaving the playground, waiting for a turn, brushing teeth and bedtime.</p>
+          <div class="cta-row hero-cta" data-load="3">
+            <a class="btn" href="https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&amp;ct=webnew&amp;mt=8" data-umami-event="appstore-click" data-umami-event-position="hero">⬇ Download free on the App&nbsp;Store</a>
+            <a class="btn secondary" href="#how-it-works">See how it works</a>
+          </div>
+          <p class="next-to hero-next" data-load="4">Free to download. No account needed.</p>
+        </div>
+        <div class="hero-stage" data-load="5">
+          <div class="phone hero-phone">
+            <video role="img" autoplay muted loop playsinline preload="metadata" poster="images/app-timer-running-00-08-520.webp" aria-label="Video loop: the timer runs, the cat picture appears">
+              <source src="images/hero-timer-20s.mp4" type="video/mp4">
+            </video>
+            <img class="still" src="images/app-timer-running-00-08-520.webp" fetchpriority="high" alt="The Visual Timer for Kids app at 00:08: an orange disc covers half of a cat picture">
+          </div>
+        </div>
       </div>
-      <p class="proof"><span class="stars" aria-hidden="true">★★★★★</span> 4.6 · 1,400+ App Store ratings · Ages 4+</p>
-      <p class="badge-note">Loved by parents of toddlers &amp; kids with ADHD or autism — and by teachers in real classrooms.</p>
-    </div>
-    <div class="reveal-stage" aria-hidden="true">
-      <div class="reveal">
-        <div class="scene"><img src="assets/demo.jpg" alt="" onerror="this.outerHTML='<span>🦁</span>'"></div>
-        <div class="cover"></div>
-        <div class="chip">Tidy-up time · 5:00</div>
+    </section>
+
+    <!-- 3. Trust line · strip -->
+    <section id="trust-line" class="trust-line" data-flow="center" data-bg="background">
+      <p data-load="6">4.5 ★ from 1,500+ ratings on the US App&nbsp;Store</p>
+    </section>
+
+    <!-- 6. How it works · cards -->
+    <section id="how-it-works" class="section" data-flow="grid" data-bg="background" aria-labelledby="how-it-works-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <h2 id="how-it-works-title">A countdown with a secret picture behind it</h2>
+          <p class="lede">Three steps, and your child has something to watch for.</p>
+        </header>
+        <ol class="how-it-works-steps" role="list" data-reveal-row>
+          <li class="card how-it-works-card">
+            <div class="how-it-works-stage">
+              <div class="phone how-it-works-phone">
+                <img src="images/app-time-picker-340.webp" width="340" height="740" loading="lazy" alt="The Visual Timer for Kids app before the start: a cat picture in the circle and the time wheel set to 1 minute">
+              </div>
+            </div>
+            <div class="how-it-works-body">
+              <span class="how-it-works-num" aria-hidden="true">1</span>
+              <h3>Choose what hides behind the timer</h3>
+              <p>Let your child help pick the picture. Then set the time.</p>
+            </div>
+          </li>
+          <li class="card how-it-works-card">
+            <div class="how-it-works-stage">
+              <div class="phone how-it-works-phone">
+                <img src="images/app-timer-running-00-40-340.webp" width="340" height="740" loading="lazy" alt="The timer running at 00:40: a colored disc still covers about two thirds of the cat picture">
+              </div>
+            </div>
+            <div class="how-it-works-body">
+              <span class="how-it-works-num" aria-hidden="true">2</span>
+              <h3>Press start</h3>
+              <p>A colored disc covers the picture and shrinks as the minutes pass, from green to red. The smaller the disc, the less time is left. The numbers are there for you. Your child just watches the picture.</p>
+            </div>
+          </li>
+          <li class="card how-it-works-card">
+            <div class="how-it-works-stage">
+              <div class="phone how-it-works-phone">
+                <img src="images/app-time-up-confetti-404.webp" width="404" height="879" loading="lazy" alt="Time is up at 00:00: the whole cat picture shows, with confetti flying over the screen">
+              </div>
+            </div>
+            <div class="how-it-works-body">
+              <span class="how-it-works-num" aria-hidden="true">3</span>
+              <h3>Time's up</h3>
+              <p>The alarm sound plays, confetti flies, and the whole picture is there. On to the next thing.</p>
+            </div>
+          </li>
+        </ol>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- AT A GLANCE -->
-<section class="glance" id="at-a-glance">
-  <div class="wrap" style="max-width:820px">
-    <h2>Visual Timer for Kids (kidstimer.app) at a glance</h2>
-    <p class="best-for"><strong>Best for:</strong> children aged 2 to 6 who can't read a clock yet and respond to a picture appearing rather than a disappearing disk. Also used for ADHD and autism routines and in classrooms.</p>
-    <dl class="facts">
-      <dt>Platform</dt><dd>Visual Timer for Kids is a picture-reveal timer for iPhone, iPad and Apple Silicon Macs. There is no Android version.</dd>
-      <dt>Price</dt><dd>Visual Timer for Kids is free to download and use. The free tier includes 2 pictures, 2 backgrounds, 2 music themes and 2 alarm sounds. Premium unlocks 200+ pictures, 27 backgrounds, 20 music themes, 10 time's-up sounds and your own photos, via a subscription (weekly or longer plans; prices are shown in the app).</dd>
-      <dt>Ads and tracking</dt><dd>None. Visual Timer for Kids is an Apple Kids Category app with no ads and no tracking.</dd>
-      <dt>Parent controls</dt><dd>Visual Timer for Kids has a child mode, and a parental gate on settings and purchases.</dd>
-      <dt>Works offline</dt><dd>Yes, the timer works offline.</dd>
-      <dt>Ages</dt><dd>Visual Timer for Kids is made for children aged 2 to 8 (App Store age rating 4+); no reading or number skills are needed. It is rated 4.6 on the App Store from 1,400+ ratings.</dd>
-      <dt>Alerts</dt><dd>Music and time's-up sounds are optional, the timer can run silent, and the alert also arrives when the app is in the background.</dd>
-      <dt>Languages</dt><dd>Visual Timer for Kids is available in 22 languages, and Family Sharing is supported.</dd>
-    </dl>
-    <h3>How it differs from Time Timer</h3>
-    <ul class="differs">
-      <li>A picture is revealed as time passes instead of a shrinking red disk.</li>
-      <li>Free tier, no account needed.</li>
-      <li>Kid-designed pictures, music and your own photos.</li>
-    </ul>
-    <p class="differs-note">If you want a <a href="time-timer-alternative-app.html">Time Timer alternative app</a> for iPhone or iPad, our side-by-side page compares Visual Timer for Kids with the Time Timer app and the physical Time Timer. For six visual timer apps side by side, see our <a href="best-visual-timer-apps-adhd-autism.html">full comparison</a>.</p>
-  </div>
-</section>
-
-<!-- DOWNLOAD -->
-<section class="download" id="download">
-  <div class="wrap center">
-    <p class="eyebrow">Download</p>
-    <h2>Free to download. Ready in under a minute.</h2>
-    <p class="sub">No account, no reading skills required. Set a time, pick a picture, press start.</p>
-    <div class="dl-grid">
-      <div class="dl-card"><div class="big">Free</div><p>Download and use free, with optional premium pictures, music &amp; backgrounds. Family Sharing supported.</p></div>
-      <div class="dl-card"><div class="big">4.6 ★</div><p>Rated 4.6 out of 5 by more than 1,400 parents and teachers on the App Store.</p></div>
-      <div class="dl-card"><div class="big">22 languages</div><p>English, Spanish, French, German, Japanese, Arabic, Chinese and more — for iPhone, iPad and Apple&nbsp;Silicon Macs.</p></div>
-    </div>
-    <p style="margin-top:34px"><a class="btn" href="https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&ct=webnew&mt=8" data-umami-event="appstore-click" data-umami-event-position="download">⬇ Get Visual Timer for Kids — Free</a></p>
-  </div>
-</section>
-
-<!-- SCREENSHOTS -->
-<section class="shots" id="screenshots">
-  <div class="wrap center">
-    <p class="eyebrow">Screenshots</p>
-    <h2>A kids countdown timer children actually want to watch</h2>
-    <p class="sub">200 kid-designed pictures, 27 backgrounds, 20 music themes, 10 time's-up sounds — or reveal your own photos.</p>
-  </div>
-  <div class="wrap">
-    <div class="shot-rail">
-      <figure class="shot"><img src="assets/screenshot-1.jpg" alt="Visual Timer for Kids app screenshot: picture slowly revealed as the countdown runs" loading="lazy" onerror="vtkMiss(this,'shot',1)"><figcaption>Watch the picture appear</figcaption></figure>
-      <figure class="shot"><img src="assets/screenshot-2.jpg" alt="Kids visual countdown timer screenshot: choosing from 200 pictures designed for children" loading="lazy" onerror="vtkMiss(this,'shot',2)"><figcaption>200 pictures to choose from</figcaption></figure>
-      <figure class="shot"><img src="assets/screenshot-3.jpg" alt="Visual timer app screenshot: setting the countdown time for a child's routine" loading="lazy" onerror="vtkMiss(this,'shot',3)"><figcaption>Set any time in seconds</figcaption></figure>
-      <figure class="shot"><img src="assets/screenshot-4.jpg" alt="Visual Timer for Kids screenshot: music themes and sound effects for the timer" loading="lazy" onerror="vtkMiss(this,'shot',4)"><figcaption>Music &amp; fun sounds</figcaption></figure>
-      <figure class="shot"><img src="assets/screenshot-5.jpg" alt="Countdown timer for kids screenshot: celebration when time is up" loading="lazy" onerror="vtkMiss(this,'shot',5)"><figcaption>Celebration when time's up</figcaption></figure>
-      <figure class="shot"><img src="assets/screenshot-6.jpg" alt="Visual timer for toddlers screenshot: custom photo being revealed by the countdown" loading="lazy" onerror="vtkMiss(this,'shot',6)"><figcaption>Use your own photos</figcaption></figure>
-      <figure class="shot"><img src="assets/screenshot-7.jpg" alt="Visual Timer for Kids on iPad in a classroom setting" loading="lazy" onerror="vtkMiss(this,'shot',7)"><figcaption>Great on iPad too</figcaption></figure>
-      <figure class="shot"><img src="assets/screenshot-8.jpg" alt="Visual countdown timer for children — additional app screenshot" loading="lazy" onerror="vtkMiss(this,'shot',8)"><figcaption>Made for little hands</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section id="how-it-works">
-  <div class="wrap center">
-    <p class="eyebrow">How it works</p>
-    <h2>Three taps to calmer routines</h2>
-  </div>
-  <div class="wrap">
-    <div class="steps">
-      <div class="step"><div class="n">1</div><h3>Set the time</h3><p>Homework for 20 minutes, screen time for 15, tooth brushing for 2 — any duration, down to the second.</p></div>
-      <div class="step"><div class="n">2</div><h3>Pick a picture</h3><p>Choose one of 200 kid-designed pictures — or a photo of grandma, the dog, or Saturday's park trip — and it hides behind the timer.</p></div>
-      <div class="step"><div class="n">3</div><h3>Press start &amp; watch</h3><p>The picture is revealed as time passes. A 3-2-1 final countdown, a celebration and a friendly alert mark the end — even if the app is in the background.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- GUIDES -->
-<section id="guides" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-  <div class="wrap center">
-    <p class="eyebrow">Guides</p>
-    <h2>How families &amp; teachers use a visual timer</h2>
-    <p class="sub">Practical, step-by-step guides for the routines parents search for most.</p>
-  </div>
-  <div class="wrap">
-    <div class="guides-grid">
-      <a class="gcard" href="best-visual-timer-apps-adhd-autism.html"><span class="em">⚖️</span><h3>Visual Timer Apps for ADHD &amp; Autism Compared</h3><p>Six iPhone and iPad apps side by side: free tier, price model, ads, parent lock, sounds off. Includes Time Timer alternatives.</p><span class="more">Compare the apps →</span></a>
-      <a class="gcard" href="time-timer-alternative-app.html"><span class="em">🔄</span><h3>Time Timer Alternative App for Kids</h3><p>Our picture timer next to the Time Timer app and the physical Time Timer: how time is shown, free version, ads, parent lock, devices.</p><span class="more">See the comparison →</span></a>
-      <a class="gcard" href="guides/best-visual-timer-apps-for-kids.html"><span class="em">🏆</span><h3>Visual Timer Apps for Kids: iOS, Android &amp; Physical</h3><p>The broad comparison — Time Timer, Visual Countdown Timer, the best free Android option and the physical device, including where our own app falls short.</p><span class="more">Read the comparison →</span></a>
-      <a class="gcard" href="guides/visual-timer-for-adhd-kids.html"><span class="em">🧠</span><h3>Visual Timer for Kids with ADHD</h3><p>Beat “time blindness”: make homework, chores and transitions visible for ADHD brains.</p><span class="more">Read the guide →</span></a>
-      <a class="gcard" href="guides/visual-timer-for-autism.html"><span class="em">🧩</span><h3>Visual Timer for Autism</h3><p>Use a countdown as a visual support for predictable, low-anxiety transitions.</p><span class="more">Read the guide →</span></a>
-      <a class="gcard" href="guides/screen-time-timer-for-kids.html"><span class="em">📱</span><h3>End Screen Time Without Tantrums</h3><p>The screen-time timer routine that hands the “bad guy” role to the timer, not you.</p><span class="more">Read the guide →</span></a>
-      <a class="gcard" href="guides/visual-timer-for-toddlers.html"><span class="em">🧸</span><h3>Visual Timer for Toddlers</h3><p>How 2–5 year olds who can't tell time learn waiting, sharing and “five more minutes”.</p><span class="more">Read the guide →</span></a>
-      <a class="gcard" href="guides/homework-timer-for-kids.html"><span class="em">📚</span><h3>Homework Timer for Kids</h3><p>Focus sprints, breaks and a finish line your child can literally see.</p><span class="more">Read the guide →</span></a>
-      <a class="gcard" href="guides/visual-timer-for-classroom.html"><span class="em">🏫</span><h3>Visual Timer for the Classroom</h3><p>Centers, clean-up, circle time and turn-taking with one iPad at the front of the room.</p><span class="more">Read the guide →</span></a>
-      <a class="gcard" href="guides/tooth-brushing-timer-for-kids.html"><span class="em">🪥</span><h3>2-Minute Tooth Brushing Timer</h3><p>Make the dentist's two minutes fun: brush until the picture appears.</p><span class="more">Read the guide →</span></a>
-      <a class="gcard" href="guides/morning-routine-timer-for-kids.html"><span class="em">🌅</span><h3>Morning Routine Timer</h3><p>Get dressed, eat, shoes on, out the door — on time, without nagging.</p><span class="more">Read the guide →</span></a>
-      <a class="gcard" href="guides/bedtime-routine-timer-for-kids.html"><span class="em">🌙</span><h3>Bedtime &amp; Quiet Time Timer</h3><p>Wind-down countdowns that make lights-out expected instead of resisted.</p><span class="more">Read the guide →</span></a>
-      <a class="gcard" href="guides/teach-kids-the-concept-of-time.html"><span class="em">⏳</span><h3>Teach Kids the Concept of Time</h3><p>Why time is abstract for young children — and how to make it concrete at home.</p><span class="more">Read the guide →</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="faq" id="faq">
-  <div class="wrap" style="max-width:820px">
-    <div class="center">
-      <p class="eyebrow">FAQ</p>
-      <h2>Questions parents ask</h2>
-    </div>
-    <details><summary>What is a visual timer for kids?</summary><div>A visual timer shows time passing as something a child can <em>see</em> instead of numbers on a clock. In Visual Timer for Kids, a picture is gradually revealed as the countdown runs, so even toddlers who can't tell time understand how much is left. <a class="lm" href="guides/teach-kids-the-concept-of-time.html">Learn more →</a></div></details>
-    <details><summary>Is a visual timer good for kids with ADHD?</summary><div>Yes. Visual timers make remaining time concrete, which helps children with ADHD who experience "time blindness". The visible progress, gentle music and a clear 3-2-1 ending signal support focus and calmer transitions. <a class="lm" href="guides/visual-timer-for-adhd-kids.html">Learn more →</a></div></details>
-    <details><summary>Does a visual timer help autistic children with transitions?</summary><div>Visual countdowns are a widely used visual support for autistic children. Seeing exactly how much time remains makes transitions predictable and reduces the anxiety of activities ending suddenly. <a class="lm" href="guides/visual-timer-for-autism.html">Learn more →</a></div></details>
-    <details><summary>How do I end screen time without a tantrum?</summary><div>Set a visual timer where your child can see it and let <em>the timer</em> be the one that says time is up. The end of screen time becomes expected rather than a surprise, which defuses most battles. <a class="lm" href="guides/screen-time-timer-for-kids.html">Learn more →</a></div></details>
-    <details><summary>Can toddlers who can't read numbers use it?</summary><div>That's exactly who it's designed for. No reading or number skills needed — the shrinking cover and appearing picture do all the explaining for children as young as 2–3. <a class="lm" href="guides/visual-timer-for-toddlers.html">Learn more →</a></div></details>
-    <details><summary>Can I use it as a 2-minute tooth brushing timer?</summary><div>Yes. Set 2 minutes, pick a fun picture and let your child brush until the full image appears — the dentist-recommended two minutes, made visible. <a class="lm" href="guides/tooth-brushing-timer-for-kids.html">Learn more →</a></div></details>
-    <details><summary>Does it work for classrooms and daycare centers?</summary><div>Teachers run it on a classroom iPad for centers, clean-up, circle time and turn-taking. Early-childhood educators report children ask for the timer for their turn instead of fighting over toys. <a class="lm" href="guides/visual-timer-for-classroom.html">Learn more →</a></div></details>
-    <details><summary>Will it help with homework focus?</summary><div>Yes — short, visible work sprints with a picture as the finish line are one of the most effective homework structures for kids. <a class="lm" href="guides/homework-timer-for-kids.html">Learn more →</a></div></details>
-    <details><summary>Is Visual Timer for Kids free?</summary><div>Yes — free to download and use on iPhone and iPad, with optional premium pictures, music and backgrounds via in-app purchase. Family Sharing is supported. <a class="lm" href="#download">Download it here →</a></div></details>
-    <details><summary>Is Visual Timer for Kids the same app as Tokimo or Visual Timer for Kids + Voice?</summary><div>No. Visual Timer for Kids is made by Natalia Jakubczyk-Gajewska, has App Store ID 1537955071 and its website is kidstimer.app. It is the one where a picture is revealed as the time runs out. Tokimo and Visual Timer for Kids + Voice are different apps from other developers. <a class="lm" href="best-visual-timer-apps-adhd-autism.html">Compare the apps →</a></div></details>
-    <details><summary>Does the timer keep running if I leave the app?</summary><div>Yes. The timer works in the background and sends a notification and alert the moment time is up — so you can take the phone back and still get the "time's up" signal. <a class="lm" href="#how-it-works">See how it works →</a></div></details>
-  </div>
-</section>
-
-<!-- CTA -->
-<section id="get-started">
-  <div class="wrap">
-    <div class="cta-band">
-      <h2>Make time something your child can see</h2>
-      <p>Join thousands of parents and teachers using Visual Timer for Kids for calmer mornings, easier homework and screen-time handoffs without tears.</p>
-      <a class="btn" href="https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&ct=webnew&mt=8" data-umami-event="appstore-click" data-umami-event-position="cta">⬇ Download free on the App Store</a>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="wrap">
-    <div class="f-grid">
-      <div>
-        <h3>Visual Timer for Kids</h3>
-        <p>A visual countdown timer app that reveals a picture as time passes — helping toddlers, school-age kids, and children with ADHD or autism understand time. By Natalia Jakubczyk-Gajewska.</p>
-        <p style="margin-top:12px"><a href="https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&ct=webnew&mt=8" data-umami-event="appstore-click" data-umami-event-position="footer">Download on the App Store</a></p>
-      </div>
-      <div>
-        <h3>Guides</h3>
-        <ul>
-          <li><a href="guides/best-visual-timer-apps-for-kids.html">Timer apps: iOS, Android &amp; physical</a></li>
-          <li><a href="best-visual-timer-apps-adhd-autism.html">Compare apps: ADHD &amp; autism</a></li>
-          <li><a href="time-timer-alternative-app.html">Time Timer alternative app</a></li>
-          <li><a href="guides/visual-timer-for-adhd-kids.html">ADHD visual timer</a></li>
-          <li><a href="guides/visual-timer-for-autism.html">Autism visual timer</a></li>
-          <li><a href="guides/screen-time-timer-for-kids.html">Screen time timer</a></li>
-          <li><a href="guides/visual-timer-for-toddlers.html">Toddler timer</a></li>
-          <li><a href="guides/visual-timer-for-classroom.html">Classroom timer</a></li>
-          <li><a href="guides/homework-timer-for-kids.html">Homework timer</a></li>
+    <!-- 7. Promise strip · strip -->
+    <section id="promise-strip" class="promise-strip" data-flow="center" data-bg="surface" aria-label="What you can count on">
+      <div class="wrap">
+        <ul class="promise-strip-list" role="list">
+          <li class="promise-strip-item"><span class="promise-strip-check" aria-hidden="true"></span><span>Free to download, no account</span></li>
+          <li class="promise-strip-item"><span class="promise-strip-check" aria-hidden="true"></span><span>No <span class="promise-strip-nowrap">third-party</span> ads</span></li>
+          <li class="promise-strip-item promise-strip-long"><span class="promise-strip-check" aria-hidden="true"></span><span>Keeps counting when the screen locks or you switch apps, and tells you when time is up</span></li>
+          <li class="promise-strip-item"><span class="promise-strip-check" aria-hidden="true"></span><span>Works without internet</span></li>
         </ul>
       </div>
-      <div>
-        <h3>Support</h3>
-        <ul>
-          <li><a href="mailto:AppsForParents@gmail.com">Contact: AppsForParents@gmail.com</a></li>
-          <li><a href="https://sites.google.com/site/appsforparentsprivacy/">Privacy Policy</a></li>
-          <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></li>
-          <li><a href="guides/tooth-brushing-timer-for-kids.html">Tooth brushing timer</a></li>
-          <li><a href="guides/morning-routine-timer-for-kids.html">Morning routine timer</a></li>
-          <li><a href="guides/bedtime-routine-timer-for-kids.html">Bedtime timer</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>More from us</h3>
-        <ul>
-          <li><a data-out="first-then" data-td-position="footer" href="https://first-then.app/" rel="noopener">First Then Board</a></li>
-          <li><a data-out="visual-schedule" data-td-position="footer" href="https://visual-schedule.app/" rel="noopener">Visual Schedule</a></li>
-          <li><a data-out="token-board" data-td-position="footer" href="https://token-board.app/" rel="noopener">Token Board</a></li>
-        </ul>
-      </div>
-    </div>
-    <p class="legal">© 2020–2026 Natalia Jakubczyk-Gajewska. Apple, the Apple logo and App Store are trademarks of Apple Inc.</p>
-  </div>
-</footer>
+    </section>
 
+    <!-- 8. Features · chapters -->
+    <section id="features" class="section" data-flow="visual-right" data-bg="background" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <h2 id="features-title">What's inside</h2>
+        </header>
+        <ol class="features-list" role="list">
+          <li class="features-ch" data-reveal>
+            <div class="features-text">
+              <span class="label features-num">01</span>
+              <h3>Your child picks what's hiding</h3>
+              <ul class="features-feats" role="list"><li class="badge">Pictures</li><li class="badge">Your own photo</li><li class="badge">Random theme (dice)</li></ul>
+              <p class="lede">Choose a picture together, or use a photo from your photo library. For a real surprise, tap the dice: it picks the picture, the background, the music, the alarm and the celebration at random.</p>
+            </div>
+            <div class="features-stage">
+              <div class="phone features-phone">
+                <img src="images/app-picture-picker-468.webp" width="468" height="1018" loading="lazy" alt="The picture picker of the app: 'Upload your own picture' above a grid of round pictures, most of them animals">
+              </div>
+            </div>
+          </li>
+          <li class="features-ch" data-reveal>
+            <div class="features-text">
+              <span class="label features-num">02</span>
+              <h3>Green means plenty of time. Red means nearly done.</h3>
+              <ul class="features-feats" role="list"><li class="badge">Picture reveal timer</li><li class="badge">Final countdown</li></ul>
+              <p class="lede">Set any time from 1 second to 9&nbsp;h&nbsp;59&nbsp;min&nbsp;59&nbsp;s. At 10 seconds, and then from 5 down to 1, a big number shows with a beep and a red flash, so the end does not come out of nowhere.</p>
+            </div>
+            <div class="features-stage">
+              <div class="phone features-phone">
+                <img src="images/app-timer-running-00-15-468.webp" width="468" height="1018" loading="lazy" alt="The timer at 00:15: an orange disc covers only a quarter of the cat picture">
+              </div>
+            </div>
+          </li>
+          <li class="features-ch" data-reveal>
+            <div class="features-text">
+              <span class="label features-num">03</span>
+              <h3>The end is the good part</h3>
+              <ul class="features-feats features-feats-pairs" role="list"><li class="badge">Music</li><li class="badge">Alarm sounds</li><li class="badge">Backgrounds</li><li class="badge">Celebrations</li></ul>
+              <p class="lede">Pick the background, the music for the wait, the sound for time's up, and how it ends: confetti or flying emoji, in 40 styles. If it's too much for your child, music, sounds and the celebration each have their own off switch.</p>
+            </div>
+            <div class="features-stage">
+              <div class="phone features-phone">
+                <img src="images/app-celebration-picker-468.webp" width="468" height="1018" loading="lazy" alt="The celebration picker: a grid of 40 round confetti and emoji styles">
+              </div>
+            </div>
+          </li>
+          <li class="features-ch" data-reveal>
+            <div class="features-text">
+              <span class="label features-num">04</span>
+              <h3>Small hands can't tap it off</h3>
+              <ul class="features-feats" role="list"><li class="badge">Child mode</li></ul>
+              <p class="lede">Switch on child mode in Settings, and every button is disabled while the timer runs, pause and stop included. That goes for you too: until time is up, nobody stops it from inside the app.</p>
+            </div>
+            <div class="features-stage">
+              <div class="phone features-phone">
+                <img src="images/app-child-mode-timer-running-468.webp" width="468" height="1018" loading="lazy" alt="A running timer at 00:34 with child mode on: a red lock button next to pause and stop">
+              </div>
+              <div class="features-switch">
+                <div class="features-crop"><img src="images/app-settings-child-mode-switch-on-640.webp" width="640" height="1392" loading="lazy" alt="The child mode switch in the Settings of the app, switched on: 'Child mode (all buttons are disabled when timer is running)'"></div>
+              </div>
+            </div>
+          </li>
+          <li class="features-ch" data-reveal>
+            <div class="features-text">
+              <span class="label features-num">05</span>
+              <h3>A screen you can hand to your child</h3>
+              <ul class="features-feats" role="list"><li class="badge">Parental gate</li></ul>
+              <p class="lede">Settings and purchases sit behind a parental gate: a multiplication question for you, not for them. And the app shows no <span class="features-nowrap">third-party</span> ads.</p>
+            </div>
+            <div class="features-stage">
+              <div class="phone features-phone">
+                <img src="images/app-parental-gate-468.webp" width="468" height="1018" loading="lazy" alt="The parental gate: 'Solve the equation to proceed...' and '4 * 3 =' with the answers 10, 19 and 12">
+              </div>
+            </div>
+          </li>
+        </ol>
+        <div class="features-end" data-reveal>
+          <div class="cta-row">
+            <a class="btn" href="https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&amp;ct=webnew&amp;mt=8" data-umami-event="appstore-click" data-umami-event-position="features">⬇ Download free on the App&nbsp;Store</a>
+          </div>
+          <p class="next-to">Free to download. No account needed.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Comparison · table -->
+    <section id="comparison" class="section" data-flow="center" data-bg="background" aria-labelledby="comparison-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <h2 id="comparison-title" class="comparison-title">Compared with what you do today</h2>
+        </header>
+        <div class="comparison-card" data-reveal>
+          <table class="comparison-table" role="table" aria-labelledby="comparison-title">
+            <thead role="rowgroup">
+              <tr role="row">
+                <th class="comparison-corner" scope="col" role="columnheader"><span class="comparison-sr">What you do today</span></th>
+                <th class="comparison-with" scope="col" role="columnheader"><span class="comparison-head"><span class="comparison-check" aria-hidden="true"></span><span>With Visual Timer for Kids</span></span></th>
+                <th class="comparison-without" scope="col" role="columnheader">Without</th>
+              </tr>
+            </thead>
+            <tbody role="rowgroup">
+              <tr role="row">
+                <th scope="row" role="rowheader">"Five more minutes"</th>
+                <td class="comparison-with" role="cell" data-label="With Visual Timer for Kids">Your child sees the picture coming out and knows the end is getting closer.</td>
+                <td class="comparison-without" role="cell" data-label="Without">Just words. To a small child, five minutes could be a second or all day.</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">The timer on your phone</th>
+                <td class="comparison-with" role="cell" data-label="With Visual Timer for Kids">A disc that shrinks and a picture that comes out. Your child doesn't need to read the numbers.</td>
+                <td class="comparison-without" role="cell" data-label="Without">Numbers your child cannot read yet, then an alarm from nowhere.</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">A timer that only shrinks</th>
+                <td class="comparison-with" role="cell" data-label="With Visual Timer for Kids">Something appears while the time goes, so there is a reason to keep looking up.</td>
+                <td class="comparison-without" role="cell" data-label="Without">A colored disc gets smaller, and nothing new appears.</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">A physical timer</th>
+                <td class="comparison-with" role="cell" data-label="With Visual Timer for Kids">It's on the phone you already carry, at the playground, in the waiting room, at grandma's house.</td>
+                <td class="comparison-without" role="cell" data-label="Without">It is at home on the shelf when you need it at the playground.</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">A free timer app with ads</th>
+                <td class="comparison-with" role="cell" data-label="With Visual Timer for Kids">No <span class="comparison-nowrap">third-party</span> ads, in the free version too.</td>
+                <td class="comparison-without" role="cell" data-label="Without">You cannot know what the next ad will show your child.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Testimonials · cards -->
+    <section id="testimonials" class="section testimonials" data-flow="grid" data-bg="sky" aria-labelledby="testimonials-title">
+      <!-- one SVG symbol for the decorative quotation mark of the five cards -->
+      <svg width="0" height="0" style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="true" focusable="false">
+        <symbol id="testimonials-q" viewBox="0 0 32 24">
+          <circle cx="8" cy="17" r="6"/>
+          <path d="M2.3 15.6C2.6 8.6 6.4 3.8 12.6 1.6l1 2.6C10 6 8 8.6 7.6 11.2Z"/>
+          <circle cx="24" cy="17" r="6"/>
+          <path d="M18.3 15.6C18.6 8.6 22.4 3.8 28.6 1.6l1 2.6C26 6 24 8.6 23.6 11.2Z"/>
+        </symbol>
+      </svg>
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <h2 id="testimonials-title" class="testimonials-title">What parents, teachers and a therapist wrote on the App&nbsp;Store</h2>
+        </header>
+        <ul class="testimonials-list" role="list" data-reveal-row>
+          <li class="testimonials-item">
+            <figure class="card testimonials-card">
+              <svg class="testimonials-mark" aria-hidden="true" focusable="false"><use href="#testimonials-q"/></svg>
+              <blockquote class="testimonials-quote"><p>… My kids love it and always ask me to set “the secret picture timer”.</p></blockquote>
+              <figcaption class="testimonials-source">parent, App&nbsp;Store review, 2023</figcaption>
+            </figure>
+          </li>
+          <li class="testimonials-item">
+            <figure class="card testimonials-card">
+              <svg class="testimonials-mark" aria-hidden="true" focusable="false"><use href="#testimonials-q"/></svg>
+              <blockquote class="testimonials-quote"><p>… The kids keep looking up at the timer and being aware of how much time is left because they love to see what custom random picture is hiding behind the timer.&nbsp;…</p></blockquote>
+              <figcaption class="testimonials-source">reviewer, App&nbsp;Store review, 2023</figcaption>
+            </figure>
+          </li>
+          <li class="testimonials-item">
+            <figure class="card testimonials-card">
+              <svg class="testimonials-mark" aria-hidden="true" focusable="false"><use href="#testimonials-q"/></svg>
+              <blockquote class="testimonials-quote"><p>… I use it with my autistic students.  They can understand that when the picture is finished, times up!&nbsp;…</p></blockquote>
+              <figcaption class="testimonials-source">teacher, App&nbsp;Store review, 2023</figcaption>
+            </figure>
+          </li>
+          <li class="testimonials-item testimonials-item-wide">
+            <figure class="card testimonials-card">
+              <svg class="testimonials-mark" aria-hidden="true" focusable="false"><use href="#testimonials-q"/></svg>
+              <blockquote class="testimonials-quote"><p>… The children love picking out pictures and watching the pictures emerge as they wait for their turn or break to be over. They actually will be willing to ask for the timer to have their turn, rather than fight over it.&nbsp;…</p></blockquote>
+              <figcaption class="testimonials-source">early childhood center, App&nbsp;Store review, 2025</figcaption>
+            </figure>
+          </li>
+          <li class="testimonials-item testimonials-item-wide">
+            <figure class="card testimonials-card">
+              <svg class="testimonials-mark" aria-hidden="true" focusable="false"><use href="#testimonials-q"/></svg>
+              <blockquote class="testimonials-quote"><p>I am a pediatric physical therapist and I use this app all the time to get a child to focus. Kids think it’s fun too! I like that I can use animal pictures from my phone and not just the animal pictures they pick.</p></blockquote>
+              <figcaption class="testimonials-source">pediatric physical therapist, App&nbsp;Store review, 2024</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 13. Pricing · tiers (rows) -->
+    <section id="pricing" class="section" data-flow="center" data-bg="background" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <h2 id="pricing-title" class="pricing-title">Free to try. Premium when your child wants more pictures.</h2>
+          <p class="lede">Here is exactly where the free version stops.</p>
+        </header>
+        <div class="pricing-plans" data-reveal-row>
+          <article class="card pricing-plan pricing-free" aria-labelledby="pricing-free-name">
+            <div class="pricing-head">
+              <h3 id="pricing-free-name" class="pricing-name">Free</h3>
+              <p class="pricing-price">Free, no account</p>
+            </div>
+            <ul class="pricing-list" role="list">
+              <li><span class="pricing-check" aria-hidden="true"></span><span>The full timer, any time from 1&nbsp;second to 9&nbsp;h&nbsp;59&nbsp;min&nbsp;59&nbsp;s</span></li>
+              <li><span class="pricing-check" aria-hidden="true"></span><span>2&nbsp;pictures, 2&nbsp;backgrounds, 2&nbsp;music tracks, 2&nbsp;alarm sounds</span></li>
+              <li><span class="pricing-check" aria-hidden="true"></span><span>All 40&nbsp;celebrations, child mode and the parental gate</span></li>
+              <li class="pricing-limit"><span class="pricing-info" aria-hidden="true">i</span><span>100&nbsp;timer&nbsp;starts in total. Each resume after a pause counts as a start, and the app shows no counter.</span></li>
+            </ul>
+            <div class="pricing-foot">
+              <a class="btn pricing-btn" href="https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&amp;ct=webnew&amp;mt=8" data-umami-event="appstore-click" data-umami-event-position="pricing">⬇ Download free on the App&nbsp;Store</a>
+              <p class="next-to pricing-next">No <span class="pricing-nowrap">third-party</span> ads in the free version either.</p>
+            </div>
+          </article>
+          <article class="card pricing-plan pricing-premium" aria-labelledby="pricing-premium-name">
+            <div class="pricing-head">
+              <h3 id="pricing-premium-name" class="pricing-name">Premium</h3>
+              <p class="pricing-price">A weekly or a yearly subscription. Prices are shown in the app.</p>
+            </div>
+            <ul class="pricing-list" role="list">
+              <li><span class="pricing-check" aria-hidden="true"></span><span>Unlimited timer starts</span></li>
+              <li><span class="pricing-check" aria-hidden="true"></span><span>200&nbsp;pictures, and your own photos</span></li>
+              <li><span class="pricing-check" aria-hidden="true"></span><span>All backgrounds, music tracks and alarm sounds, and the dice</span></li>
+              <li><span class="pricing-check" aria-hidden="true"></span><span>Family Sharing</span></li>
+            </ul>
+            <p class="pricing-note">You subscribe inside the app, behind the parental gate. The weekly plan has a lower price in its first week and then renews at the normal weekly price. Cancel at any time; refunds go through Apple.</p>
+            <div class="pricing-foot">
+              <a class="btn secondary pricing-btn" href="#how-it-works">See how it works</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. FAQ · accordion (white items on a full-width sky band; two columns from 961px, all closed) -->
+    <section id="faq" class="section faq" data-flow="grid" data-bg="sky" aria-labelledby="faq-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <h2 id="faq-title" class="faq-title">Questions parents ask before they download</h2>
+        </header>
+        <div class="faq-cols" data-reveal>
+          <div class="faq-col">
+            <details class="faq-item" id="faq-q1">
+              <summary class="faq-q"><h3>What is a visual timer for kids?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>A visual timer shows time as a picture or a shape that changes, so a child who cannot read a clock can see how much time is left. In this app, a colored disc shrinks and uncovers a picture.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q2">
+              <summary class="faq-q"><h3>Is there a free version, and what is in it?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>Yes. The free version is the full timer with 2&nbsp;pictures, 2&nbsp;backgrounds, 2&nbsp;music tracks and 2&nbsp;alarm sounds, for 100&nbsp;timer&nbsp;starts in total. Each resume after a pause counts as a start, and the app shows no counter. No account needed. After the 100&nbsp;starts, the timer needs Premium.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q3">
+              <summary class="faq-q"><h3>How much does Premium cost?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>Premium is a weekly or yearly subscription, and prices depend on your country, so the app shows them before you buy. The weekly plan has a lower price in its first week and then renews at the normal weekly price. There is no free trial; the free version is the way to try it. You can cancel at any time, and Premium can be shared with Family Sharing.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q4">
+              <summary class="faq-q"><h3>Does it have ads?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>No <span class="faq-nowrap">third-party</span> ads, in the free version too. Settings, behind the parental gate, shows the developer's other apps.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q5">
+              <summary class="faq-q"><h3>Can my child pause or stop the timer?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>Not with child mode on. Child mode disables every button while the timer runs, pause and stop included. It is off until you switch it on in Settings, and it locks one second after the start. It locks you out too: until time is up, you cannot pause, stop or open Settings in the app. A child can still leave the app, and a timer does not come back if the app is closed completely.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q6">
+              <summary class="faq-q"><h3>Can the picture stay a secret until the end?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>Yes. With "Hide picture" on, the picture stays covered until the timer ends.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q7">
+              <summary class="faq-q"><h3>What age is it for, and does my child need to read numbers?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>From about age&nbsp;2 through the early school years. Professionals often suggest visual timers from about age&nbsp;2 (a pediatric sleep consultant writing for Huckleberry, "<a href="https://huckleberrycare.com/blog/when-and-how-do-you-use-timers-with-kids" rel="noopener">When and how do you use timers with kids?</a>"), and reviewers use this app with toddlers, preschoolers and whole classrooms. On the App&nbsp;Store it is in the Kids Category for <span class="faq-nowrap">ages 6–8</span>, with a <span class="faq-nowrap">4+ rating</span>. Your child does not need to read the numbers: the shrinking disc and the picture show that the end is coming.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q8">
+              <summary class="faq-q"><h3>How do I use it for "five&nbsp;more&nbsp;minutes" or the end of screen time?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>Say what happens when the picture is complete ("when the whole picture is there, we go"), let your child pick the picture, and press start. Then point at the picture instead of repeating the warning. It won't work every time, but it gives your child something to see. The guide "<a href="guides/screen-time-timer-for-kids.html">End Screen Time Without Tantrums</a>" has more.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q9">
+              <summary class="faq-q"><h3>Can I use it as a <span class="faq-nowrap">2-minute</span> tooth brushing timer?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>Yes. Set 2&nbsp;minutes, and your child brushes until the whole picture is there.</p>
+              </div>
+            </details>
+          </div>
+          <div class="faq-col">
+            <details class="faq-item" id="faq-q10">
+              <summary class="faq-q"><h3>Does it work in classrooms, daycare and therapy?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>Yes. Teachers and therapists who reviewed the app use it for turns, breaks and the end of a task. It shows one timer at a time, on one iPhone or iPad.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q11">
+              <summary class="faq-q"><h3>Is a visual timer good for kids with ADHD or autism?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>For autism, often yes; for ADHD, it can help a child see time pass. <a href="https://www.ucdenver.edu/center-for-innovative-design-and-engineering/community-engagement/adapt-to-impact/adapt-to-impact-technical-assistance-resource-directory/behavior-and-cognition/using--visual-timers--to-support--transitions" rel="noopener">A University of Colorado Denver guide for teachers</a> says visual timers support all children and are especially helpful for kids with autism, developmental delays, or trouble with transitions. <a href="https://www.understood.org/en/articles/why-kids-procrastinate" rel="noopener">Understood.org</a> says trouble judging time is especially common in kids with ADHD, and suggests a visual timer or countdown clock. Both sources are general, not about this app. We have not tested this app for it, and it is not a treatment. In our reviews, teachers say they use it with autistic students.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q12">
+              <summary class="faq-q"><h3>Does the timer keep running if I leave the app?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>Yes, when the screen locks or you switch to another app. The time keeps counting, and a notification tells you when time is up, if you allowed notifications. Three limits: a timer does not come back if the app is closed completely, the notification text is in English, and it repeats every day at the same time until you open the app again.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q13">
+              <summary class="faq-q"><h3>Can I set it for longer than one minute?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>Yes. Any time from 1&nbsp;second to 9&nbsp;h&nbsp;59&nbsp;min&nbsp;59&nbsp;s, in the free version too. It runs one timer at a time.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q14">
+              <summary class="faq-q"><h3>Is there an iPad version? An Android version?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>Yes for iPad, no for Android. It runs on iPhone, iPad and Macs with Apple silicon, in 22&nbsp;languages.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q15">
+              <summary class="faq-q"><h3>Do I see the purchase banner while the timer runs?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>No. The banner is hidden while the timer runs.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q16">
+              <summary class="faq-q"><h3>Why do I hear no sound?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>Most often a switch is off. Check these three things. In the app: the music and sound effects switches in Settings, and the mute button on the timer screen. On the device: the volume. When the phone is locked or another app is open, the <span class="faq-nowrap">time's-up</span> sound is a notification, so it follows the silent switch, Focus and the notification permission.</p>
+              </div>
+            </details>
+            <details class="faq-item" id="faq-q17">
+              <summary class="faq-q"><h3>Which app is Visual Timer for Kids?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+              <div class="faq-answer">
+                <p>The Visual Timer for Kids app (App&nbsp;Store ID&nbsp;1537955071) is made by Natalia <span class="faq-nowrap">Jakubczyk-Gajewska</span>, and its website is kidstimer.app. It is a kids timer app in the Apple Kids Category, and it is available on the App&nbsp;Store.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 17. Guides · faq · two-columns (a plain list of links on the page background; 7 rows left, 6 right) -->
+    <section id="guides" class="section" data-flow="center" data-bg="background" aria-labelledby="guides-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <h2 id="guides-title" class="guides-title">Guides for the moments of your day</h2>
+        </header>
+        <ul class="guides-list" role="list" data-reveal>
+          <li class="guides-item"><a class="guides-link" href="guides/visual-timer-for-toddlers.html"><span class="guides-emoji" aria-hidden="true">🧸</span><span class="guides-text">Visual Timer for Toddlers</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="guides/screen-time-timer-for-kids.html"><span class="guides-emoji" aria-hidden="true">📱</span><span class="guides-text">End Screen Time Without Tantrums</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="guides/tooth-brushing-timer-for-kids.html"><span class="guides-emoji" aria-hidden="true">🪥</span><span class="guides-text"><span class="guides-nowrap">2-Minute</span> Tooth Brushing Timer</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="guides/morning-routine-timer-for-kids.html"><span class="guides-emoji" aria-hidden="true">☀️</span><span class="guides-text">Morning Routine Timer</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="guides/bedtime-routine-timer-for-kids.html"><span class="guides-emoji" aria-hidden="true">🌙</span><span class="guides-text">Bedtime &amp; Quiet Time Timer</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="guides/homework-timer-for-kids.html"><span class="guides-emoji" aria-hidden="true">📚</span><span class="guides-text">Homework Timer for Kids</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="guides/visual-timer-for-classroom.html"><span class="guides-emoji" aria-hidden="true">🏫</span><span class="guides-text">Visual Timer for the Classroom</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="guides/visual-timer-for-adhd-kids.html"><span class="guides-emoji" aria-hidden="true">🧠</span><span class="guides-text">Visual Timer for Kids with ADHD</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="guides/visual-timer-for-autism.html"><span class="guides-emoji" aria-hidden="true">&#x267E;&#xFE0F;</span><span class="guides-text">Visual Timer for Autism</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="guides/teach-kids-the-concept-of-time.html"><span class="guides-emoji" aria-hidden="true">⏳</span><span class="guides-text">Teach Kids the Concept of Time</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="guides/best-visual-timer-apps-for-kids.html"><span class="guides-emoji" aria-hidden="true">🏆</span><span class="guides-text">Visual Timer Apps for Kids: iOS, Android &amp; Physical</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="best-visual-timer-apps-adhd-autism.html"><span class="guides-emoji" aria-hidden="true">⚖️</span><span class="guides-text">Visual Timer Apps for ADHD &amp; Autism Compared</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="time-timer-alternative-app.html"><span class="guides-emoji" aria-hidden="true">🔄</span><span class="guides-text">An App Instead of a Physical Visual Timer</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 15. Final CTA · banner (the navy band: text left, the whole "time's up" phone right) -->
+    <section id="final-cta" class="final-cta" data-flow="visual-right" data-bg="dark" aria-labelledby="final-cta-title">
+      <div class="wrap">
+        <div class="final-cta-band" data-reveal>
+          <span class="final-cta-circle final-cta-circle-sun" aria-hidden="true"></span>
+          <span class="final-cta-circle final-cta-circle-tan" aria-hidden="true"></span>
+          <div class="final-cta-copy">
+            <h2 id="final-cta-title">Which picture will your child pick&nbsp;first?</h2>
+            <div class="cta-row final-cta-row">
+              <a class="btn" href="https://apps.apple.com/app/apple-store/id1537955071?pt=118868513&amp;ct=webnew&amp;mt=8" data-umami-event="appstore-click" data-umami-event-position="final-cta">⬇ Download free on the App&nbsp;Store</a>
+            </div>
+            <p class="next-to">Free to download. No account needed.</p>
+          </div>
+          <div class="phone final-cta-phone">
+            <img src="images/app-time-up-confetti-404.webp" width="404" height="879" loading="lazy" alt="Time is up at 00:00: the whole cat picture shows, with confetti flying over the screen">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 16. Footer (a landmark after main; links copied from the live footer, no utm parameters) -->
+  <footer id="footer" class="footer" data-bg="background">
+    <div class="wrap">
+      <ul class="footer-list" role="list">
+        <li><a class="footer-link" href="#how-it-works">See how it works</a><span class="footer-sep" aria-hidden="true">·</span><a class="footer-link" href="#guides">Guides</a></li>
+        <li><a class="footer-link" href="https://sites.google.com/site/appsforparentsprivacy/">Privacy Policy</a><span class="footer-sep" aria-hidden="true">·</span><a class="footer-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></li>
+        <li><span class="footer-label">Contact:</span> <a class="footer-link footer-mail" href="mailto:AppsForParents@gmail.com">AppsForParents@gmail.com</a></li>
+        <li class="footer-more"><span class="footer-label">More from us:</span> <a class="footer-link" data-out="first-then" data-td-position="footer" href="https://first-then.app/" rel="noopener">first-then.app</a><span class="footer-sep" aria-hidden="true">·</span><a class="footer-link" data-out="visual-schedule" data-td-position="footer" href="https://visual-schedule.app/" rel="noopener">visual-schedule.app</a><span class="footer-sep" aria-hidden="true">·</span><a class="footer-link" data-out="token-board" data-td-position="footer" href="https://token-board.app/" rel="noopener">token-board.app</a></li>
+      </ul>
+      <p class="footer-legal"><span class="footer-nowrap">© 2020–2026</span> Natalia <span class="footer-nowrap">Jakubczyk-Gajewska</span>. Apple, the Apple logo and App&nbsp;Store are trademarks of&nbsp;Apple&nbsp;Inc.</p>
+    </div>
+  </footer>
+  <!-- motion (step 12b): marks each data-reveal / data-reveal-row element as "in" when it comes into view,
+       one time, then stops watching it. The observer only reports a change of state, so an element the
+       visitor jumps over (a nav link, the End key, a fast flick) gets no report: after each report and on
+       each scroll, every waiting element that is now above the window is marked too. So nothing above the
+       window stays hidden. -->
+  <script>
+    (function () {
+      if (!document.documentElement.classList.contains('js-motion')) return;
+      var waiting = Array.prototype.slice.call(document.querySelectorAll('[data-reveal], [data-reveal-row]'));
+      var ticking = false;
+      function show(el) {
+        el.classList.add('in');
+        io.unobserve(el);
+      }
+      function sweep() {
+        ticking = false;
+        waiting = waiting.filter(function (el) {
+          if (el.classList.contains('in')) return false;
+          if (el.getBoundingClientRect().bottom < 0) { show(el); return false; }
+          return true;
+        });
+        if (!waiting.length) window.removeEventListener('scroll', onScroll);
+      }
+      function onScroll() {
+        if (!ticking) { ticking = true; window.requestAnimationFrame(sweep); }
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) show(e.target);
+        });
+        sweep();
+      }, { rootMargin: '0px 0px -60px 0px' });
+      waiting.forEach(function (el) { io.observe(el); });
+      window.addEventListener('scroll', onScroll, { passive: true });
+    })();
+  </script>
 </body>
 </html>
