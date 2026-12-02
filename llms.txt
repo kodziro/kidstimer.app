@@ -12,7 +12,7 @@ Disambiguation: Visual Timer for Kids (kidstimer.app) is NOT the same app as Tok
 ## Key facts
 
 - Platform: iPhone, iPad and Apple Silicon Macs. There is no Android version.
-- Price: free to download and use. The free tier includes 2 pictures, 2 backgrounds, 2 music themes and 2 alarm sounds. Premium unlocks 200+ pictures, 27 backgrounds, 20 music themes, 10 time's-up sounds and your own photos, via a subscription (weekly or longer plans; prices are shown in the app).
+- Price: free to download and use. The free tier includes 2 pictures, 2 backgrounds, 2 music themes and 2 alarm sounds. Premium unlocks 200+ pictures, 29 backgrounds, 20 music themes, 10 time's-up sounds and your own photos, via a subscription (weekly or longer plans; prices are shown in the app).
 - Ads and tracking: none. It is an Apple Kids Category app with no ads and no tracking.
 - Parent controls: a child mode, and a parental gate on settings and purchases.
 - Works offline: yes.
