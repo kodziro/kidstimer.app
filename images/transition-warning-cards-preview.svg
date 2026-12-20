@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif">
+<title>Transition warning cards</title>
+<rect width="612" height="792" fill="#fff"/>
+<text x="54" y="50" font-size="20" font-weight="700" fill="#000000" stroke="none">Transition warning cards</text>
+<text x="54" y="70" font-size="11" fill="#4c4c4c" stroke="none">Cut along the dashed lines. Show a card as you say the words, for example: "5 more minutes, then bath."</text>
+<path d="M54 708L558 708L558 88L54 88Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M306 708L306 88" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M54 553L558 553" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M54 398L558 398" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M54 243L558 243" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M118 165.5L118 121.5C137.91 121.5 155.35 134.88 160.5 154.11C165.66 173.35 157.25 193.65 140 203.61Z" stroke="#000000" stroke-width="1" fill="#b8b8b8"/>
+<path d="M118 121.5C142.3 121.5 162 141.2 162 165.5C162 189.8 142.3 209.5 118 209.5C93.7 209.5 74 189.8 74 165.5C74 141.2 93.7 121.5 118 121.5Z" stroke="#000000" stroke-width="3"/>
+<text x="178" y="160.5" font-size="26" font-weight="700" fill="#000000" stroke="none">5 more</text>
+<text x="178" y="190.5" font-size="26" font-weight="700" fill="#000000" stroke="none">minutes</text>
+<path d="M370 165.5L370 121.5C389.91 121.5 407.35 134.88 412.5 154.11C417.66 173.35 409.25 193.65 392 203.61Z" stroke="#000000" stroke-width="1" fill="#b8b8b8"/>
+<path d="M370 121.5C394.3 121.5 414 141.2 414 165.5C414 189.8 394.3 209.5 370 209.5C345.7 209.5 326 189.8 326 165.5C326 141.2 345.7 121.5 370 121.5Z" stroke="#000000" stroke-width="3"/>
+<text x="430" y="160.5" font-size="26" font-weight="700" fill="#000000" stroke="none">5 more</text>
+<text x="430" y="190.5" font-size="26" font-weight="700" fill="#000000" stroke="none">minutes</text>
+<path d="M118 320.5L118 276.5C133.72 276.5 148.25 284.89 156.11 298.5Z" stroke="#000000" stroke-width="1" fill="#b8b8b8"/>
+<path d="M118 276.5C142.3 276.5 162 296.2 162 320.5C162 344.8 142.3 364.5 118 364.5C93.7 364.5 74 344.8 74 320.5C74 296.2 93.7 276.5 118 276.5Z" stroke="#000000" stroke-width="3"/>
+<text x="178" y="315.5" font-size="26" font-weight="700" fill="#000000" stroke="none">2 more</text>
+<text x="178" y="345.5" font-size="26" font-weight="700" fill="#000000" stroke="none">minutes</text>
+<path d="M370 320.5L370 276.5C385.72 276.5 400.25 284.89 408.11 298.5Z" stroke="#000000" stroke-width="1" fill="#b8b8b8"/>
+<path d="M370 276.5C394.3 276.5 414 296.2 414 320.5C414 344.8 394.3 364.5 370 364.5C345.7 364.5 326 344.8 326 320.5C326 296.2 345.7 276.5 370 276.5Z" stroke="#000000" stroke-width="3"/>
+<text x="430" y="315.5" font-size="26" font-weight="700" fill="#000000" stroke="none">2 more</text>
+<text x="430" y="345.5" font-size="26" font-weight="700" fill="#000000" stroke="none">minutes</text>
+<path d="M118 475.5L118 431.5C125.72 431.5 133.31 433.53 140 437.39Z" stroke="#000000" stroke-width="1" fill="#b8b8b8"/>
+<path d="M118 431.5C142.3 431.5 162 451.2 162 475.5C162 499.8 142.3 519.5 118 519.5C93.7 519.5 74 499.8 74 475.5C74 451.2 93.7 431.5 118 431.5Z" stroke="#000000" stroke-width="3"/>
+<text x="178" y="470.5" font-size="26" font-weight="700" fill="#000000" stroke="none">1 more</text>
+<text x="178" y="500.5" font-size="26" font-weight="700" fill="#000000" stroke="none">minute</text>
+<path d="M370 475.5L370 431.5C377.72 431.5 385.31 433.53 392 437.39Z" stroke="#000000" stroke-width="1" fill="#b8b8b8"/>
+<path d="M370 431.5C394.3 431.5 414 451.2 414 475.5C414 499.8 394.3 519.5 370 519.5C345.7 519.5 326 499.8 326 475.5C326 451.2 345.7 431.5 370 431.5Z" stroke="#000000" stroke-width="3"/>
+<text x="430" y="470.5" font-size="26" font-weight="700" fill="#000000" stroke="none">1 more</text>
+<text x="430" y="500.5" font-size="26" font-weight="700" fill="#000000" stroke="none">minute</text>
+<path d="M118 586.5C142.3 586.5 162 606.2 162 630.5C162 654.8 142.3 674.5 118 674.5C93.7 674.5 74 654.8 74 630.5C74 606.2 93.7 586.5 118 586.5Z" stroke="#000000" stroke-width="3"/>
+<path d="M100.4 629.62L113.6 643.7L137.36 614.66" stroke="#000000" stroke-width="6"/>
+<text x="178" y="625.5" font-size="26" font-weight="700" fill="#000000" stroke="none">All</text>
+<text x="178" y="655.5" font-size="26" font-weight="700" fill="#000000" stroke="none">done</text>
+<path d="M370 586.5C394.3 586.5 414 606.2 414 630.5C414 654.8 394.3 674.5 370 674.5C345.7 674.5 326 654.8 326 630.5C326 606.2 345.7 586.5 370 586.5Z" stroke="#000000" stroke-width="3"/>
+<path d="M352.4 629.62L365.6 643.7L389.36 614.66" stroke="#000000" stroke-width="6"/>
+<text x="430" y="625.5" font-size="26" font-weight="700" fill="#000000" stroke="none">All</text>
+<text x="430" y="655.5" font-size="26" font-weight="700" fill="#000000" stroke="none">done</text>
+<text x="54" y="736" font-size="10" fill="#4c4c4c" stroke="none">Free to print and copy for home and classroom.</text>
+<text x="276.27" y="752" font-size="10" fill="#4c4c4c" stroke="none">kidstimer.app</text>
+</svg>
