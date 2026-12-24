@@ -2,7 +2,8 @@
   TelemetryDeck "printable-download" signal for kidstimer.app (the web site
   only; the iOS app has no analytics).
 
-  Loaded only by guides/transition-timer-for-kids.html. It does not touch
+  Loaded only by guides/transition-timer-for-kids.html and
+  guides/potty-training-timer.html. It does not touch
   appstore-click.js, which keeps sending its own signals on every page.
 
   One signal per click on a download link of a printable PDF. Such a link
@@ -23,7 +24,7 @@
 (function () {
   var APP_ID = 'C8069B87-B2F9-4171-A86E-90D5F369254D';
   var SDK_URL = 'https://cdn.jsdelivr.net/npm/@telemetrydeck/sdk@2.0.4/dist/telemetrydeck.js';
-  var FILES = { 'transition-cards': 1 };
+  var FILES = { 'transition-cards': 1, 'potty-plan': 1 };
   var td = null;
 
   function pageSlug() {

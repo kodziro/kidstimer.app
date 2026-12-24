@@ -868,17 +868,17 @@
    background with its normal padding: the FAQ band ends with its own 80px (56px) bottom padding inside the
    sky, so band edge to headline is one section space (80px, 56px on a phone), headline to the list 48px
    (32px), the last row of the left column to the section end 80px (56px).
-   One list, read 1 to 13: the grid fills the left column first (7 rows), then the right one (6 rows), so
+   One list, read 1 to 15: the grid fills the left column first (8 rows), then the right one (7 rows), so
    the right column simply ends one row earlier, as in the FAQ. The grid rows are shared, so a row with a
    two-line title on one side keeps the lines of both columns level. The titles are links, not headings:
    the h2 is the only heading of the section.
    The jump target of the footer link "Guides": as the FAQ, 20px (40px under 880px) of scroll margin */
 .lp #guides { scroll-margin-top: 20px; }
 .lp .guides-title { text-wrap: balance; }
-.lp .guides-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(7, auto); grid-auto-flow: column; column-gap: 48px; max-width: 1040px; margin: 0 auto; }
+.lp .guides-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(8, auto); grid-auto-flow: column; column-gap: 48px; max-width: 1040px; margin: 0 auto; }
 /* a 1px line under each row, and over the first row of each column */
 .lp .guides-item { border-bottom: 1px solid var(--line); }
-.lp .guides-item:nth-child(1), .lp .guides-item:nth-child(8) { border-top: 1px solid var(--line); }
+.lp .guides-item:nth-child(1), .lp .guides-item:nth-child(9) { border-top: 1px solid var(--line); }
 /* the whole row is the link: at least 56px high (52px on a phone). Its name is the title only: the emoji
    and the arrow are aria-hidden */
 .lp .guides-link { display: flex; align-items: center; gap: 14px; min-height: 56px; height: 100%; padding: 12px 6px 12px 4px; border-radius: var(--rounded-sm); color: var(--ink); text-decoration: none; font: 700 18px/1.3 var(--font-display); }
@@ -904,12 +904,12 @@
   .lp .guides-list { column-gap: 32px; }
   .lp .guides-link { font-size: 17px; gap: 12px; }
 }
-/* 820px and narrower (brand.md: card rows are 1 column under 820px): one column of 13 rows, at most 560px
-   wide. The two columns become one list with no double line and no extra gap at the join between 7 and 8
-   (8 loses its top line) */
+/* 820px and narrower (brand.md: card rows are 1 column under 820px): one column of 15 rows, at most 560px
+   wide. The two columns become one list with no double line and no extra gap at the join between 8 and 9
+   (9 loses its top line) */
 @media (max-width: 820px) {
   .lp .guides-list { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-flow: row; max-width: 560px; }
-  .lp .guides-item:nth-child(8) { border-top: 0; }
+  .lp .guides-item:nth-child(9) { border-top: 0; }
 }
 /* phone (680px and narrower): 52px rows, a 28px emoji box */
 @media (max-width: 680px) {
@@ -1484,7 +1484,7 @@
       </div>
     </section>
 
-    <!-- 17. Guides · faq · two-columns (a plain list of links on the page background; 7 rows left, 6 right) -->
+    <!-- 17. Guides · faq · two-columns (a plain list of links on the page background; 8 rows left, 7 right) -->
     <section id="guides" class="section" data-flow="center" data-bg="background" aria-labelledby="guides-title">
       <div class="wrap">
         <header class="section-head" data-reveal>
@@ -1494,6 +1494,7 @@
           <li class="guides-item"><a class="guides-link" href="guides/visual-timer-for-toddlers.html"><span class="guides-emoji" aria-hidden="true">🧸</span><span class="guides-text">Visual Timer for Toddlers</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
           <li class="guides-item"><a class="guides-link" href="guides/screen-time-timer-for-kids.html"><span class="guides-emoji" aria-hidden="true">📱</span><span class="guides-text">End Screen Time Without Tantrums</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
           <li class="guides-item"><a class="guides-link" href="guides/tooth-brushing-timer-for-kids.html"><span class="guides-emoji" aria-hidden="true">🪥</span><span class="guides-text"><span class="guides-nowrap">2-Minute</span> Tooth Brushing Timer</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
+          <li class="guides-item"><a class="guides-link" href="guides/potty-training-timer.html"><span class="guides-emoji" aria-hidden="true">🚽</span><span class="guides-text">Potty Training Timer</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
           <li class="guides-item"><a class="guides-link" href="guides/morning-routine-timer-for-kids.html"><span class="guides-emoji" aria-hidden="true">☀️</span><span class="guides-text">Morning Routine Timer</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
           <li class="guides-item"><a class="guides-link" href="guides/bedtime-routine-timer-for-kids.html"><span class="guides-emoji" aria-hidden="true">🌙</span><span class="guides-text">Bedtime &amp; Quiet Time Timer</span><span class="guides-arrow" aria-hidden="true"></span></a></li>
           <li class="guides-item"><a class="guides-link" href="guides/homework-timer-for-kids.html"><span class="guides-emoji" aria-hidden="true">📚</span><span class="guides-text">Homework Timer for Kids</span><span class="guides-arrow" aria-hidden="true"></span></a></li>

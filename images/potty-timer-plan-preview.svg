@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif">
+<title>Potty timer plan</title>
+<rect width="612" height="792" fill="#fff"/>
+<text x="54" y="50" font-size="20" font-weight="700" fill="#000000" stroke="none">Potty timer plan</text>
+<text x="54" y="70" font-size="11" fill="#4c4c4c" stroke="none">Two timers: a reminder ("time to try") and a short sit timer on the potty.</text>
+<path d="M528 54L528 28C539.77 28 550.07 35.9 553.11 47.27C556.16 58.64 551.19 70.63 541 76.52Z" stroke="#000000" stroke-width="1" fill="#b8b8b8"/>
+<path d="M528 28C542.36 28 554 39.64 554 54C554 68.36 542.36 80 528 80C513.64 80 502 68.36 502 54C502 39.64 513.64 28 528 28Z" stroke="#000000" stroke-width="3"/>
+<path d="M70 104C78.84 104 86 111.16 86 120C86 128.84 78.84 136 70 136C61.16 136 54 128.84 54 120C54 111.16 61.16 104 70 104Z" stroke="#000000" stroke-width="2"/>
+<text x="65.55" y="125.5" font-size="16" font-weight="700" fill="#000000" stroke="none">1</text>
+<text x="100" y="116" font-size="15" font-weight="700" fill="#000000" stroke="none">Set the reminder.</text>
+<text x="100" y="133" font-size="11.5" fill="#4c4c4c" stroke="none">When it rings, say: "The timer says it is potty time."</text>
+<path d="M70 160C78.84 160 86 167.16 86 176C86 184.84 78.84 192 70 192C61.16 192 54 184.84 54 176C54 167.16 61.16 160 70 160Z" stroke="#000000" stroke-width="2"/>
+<text x="65.55" y="181.5" font-size="16" font-weight="700" fill="#000000" stroke="none">2</text>
+<text x="100" y="172" font-size="15" font-weight="700" fill="#000000" stroke="none">Make potty time happy.</text>
+<text x="100" y="189" font-size="11.5" fill="#4c4c4c" stroke="none">The timer gives the signal, not you. Same words every time.</text>
+<path d="M70 216C78.84 216 86 223.16 86 232C86 240.84 78.84 248 70 248C61.16 248 54 240.84 54 232C54 223.16 61.16 216 70 216Z" stroke="#000000" stroke-width="2"/>
+<text x="65.55" y="237.5" font-size="16" font-weight="700" fill="#000000" stroke="none">3</text>
+<text x="100" y="228" font-size="15" font-weight="700" fill="#000000" stroke="none">Sit with the sit timer.</text>
+<text x="100" y="245" font-size="11.5" fill="#4c4c4c" stroke="none">A few minutes, not more than 5. Wants to get off sooner? Let them.</text>
+<path d="M70 272C78.84 272 86 279.16 86 288C86 296.84 78.84 304 70 304C61.16 304 54 296.84 54 288C54 279.16 61.16 272 70 272Z" stroke="#000000" stroke-width="2"/>
+<text x="65.55" y="293.5" font-size="16" font-weight="700" fill="#000000" stroke="none">4</text>
+<text x="100" y="284" font-size="15" font-weight="700" fill="#000000" stroke="none">Praise the try.</text>
+<text x="100" y="301" font-size="11.5" fill="#4c4c4c" stroke="none">Sitting counts, also when nothing happens.</text>
+<path d="M70 328C78.84 328 86 335.16 86 344C86 352.84 78.84 360 70 360C61.16 360 54 352.84 54 344C54 335.16 61.16 328 70 328Z" stroke="#000000" stroke-width="2"/>
+<text x="65.55" y="349.5" font-size="16" font-weight="700" fill="#000000" stroke="none">5</text>
+<text x="100" y="340" font-size="15" font-weight="700" fill="#000000" stroke="none">Start the reminder again.</text>
+<text x="100" y="357" font-size="11.5" fill="#4c4c4c" stroke="none">Wash hands, set the next reminder, back to play.</text>
+<text x="54" y="420" font-size="15" font-weight="700" fill="#000000" stroke="none">Our times</text>
+<text x="54" y="437" font-size="11" fill="#4c4c4c" stroke="none">Write down the times you chose. Make the gap longer when your child stays dry between tries.</text>
+<path d="M54 614L558 614L558 452L54 452Z" stroke="#737373" stroke-width="1"/>
+<path d="M204 614L204 452" stroke="#737373" stroke-width="1"/>
+<path d="M390 614L390 452" stroke="#737373" stroke-width="1"/>
+<path d="M54 478L558 478" stroke="#737373" stroke-width="1"/>
+<path d="M54 512L558 512" stroke="#737373" stroke-width="1"/>
+<path d="M54 546L558 546" stroke="#737373" stroke-width="1"/>
+<path d="M54 580L558 580" stroke="#737373" stroke-width="1"/>
+<text x="64" y="469" font-size="11" font-weight="700" fill="#000000" stroke="none">Starting on (date)</text>
+<text x="214" y="469" font-size="11" font-weight="700" fill="#000000" stroke="none">Reminder rings</text>
+<text x="400" y="469" font-size="11" font-weight="700" fill="#000000" stroke="none">Sit timer</text>
+<text x="214" y="500" font-size="11" fill="#737373" stroke="none">every ________ minutes</text>
+<text x="400" y="500" font-size="11" fill="#737373" stroke="none">________ minutes</text>
+<text x="214" y="534" font-size="11" fill="#737373" stroke="none">every ________ minutes</text>
+<text x="400" y="534" font-size="11" fill="#737373" stroke="none">________ minutes</text>
+<text x="214" y="568" font-size="11" fill="#737373" stroke="none">every ________ minutes</text>
+<text x="400" y="568" font-size="11" fill="#737373" stroke="none">________ minutes</text>
+<text x="214" y="602" font-size="11" fill="#737373" stroke="none">every ________ minutes</text>
+<text x="400" y="602" font-size="11" fill="#737373" stroke="none">________ minutes</text>
+<text x="54" y="650" font-size="12" font-weight="700" fill="#000000" stroke="none">Good tries: color a star for each one.</text>
+<path d="M74 663L78.2 674.22L90.17 674.75L80.79 682.21L83.99 693.75L74 687.14L64.01 693.75L67.21 682.21L57.83 674.75L69.8 674.22Z" stroke="#000000" stroke-width="1.5"/>
+<path d="M125.5 663L129.7 674.22L141.67 674.75L132.29 682.21L135.49 693.75L125.5 687.14L115.51 693.75L118.71 682.21L109.33 674.75L121.3 674.22Z" stroke="#000000" stroke-width="1.5"/>
+<path d="M177 663L181.2 674.22L193.17 674.75L183.79 682.21L186.99 693.75L177 687.14L167.01 693.75L170.21 682.21L160.83 674.75L172.8 674.22Z" stroke="#000000" stroke-width="1.5"/>
+<path d="M228.5 663L232.7 674.22L244.67 674.75L235.29 682.21L238.49 693.75L228.5 687.14L218.51 693.75L221.71 682.21L212.33 674.75L224.3 674.22Z" stroke="#000000" stroke-width="1.5"/>
+<path d="M280 663L284.2 674.22L296.17 674.75L286.79 682.21L289.99 693.75L280 687.14L270.01 693.75L273.21 682.21L263.83 674.75L275.8 674.22Z" stroke="#000000" stroke-width="1.5"/>
+<path d="M331.5 663L335.7 674.22L347.67 674.75L338.29 682.21L341.49 693.75L331.5 687.14L321.51 693.75L324.71 682.21L315.33 674.75L327.3 674.22Z" stroke="#000000" stroke-width="1.5"/>
+<path d="M383 663L387.2 674.22L399.17 674.75L389.79 682.21L392.99 693.75L383 687.14L373.01 693.75L376.21 682.21L366.83 674.75L378.8 674.22Z" stroke="#000000" stroke-width="1.5"/>
+<path d="M434.5 663L438.7 674.22L450.67 674.75L441.29 682.21L444.49 693.75L434.5 687.14L424.51 693.75L427.71 682.21L418.33 674.75L430.3 674.22Z" stroke="#000000" stroke-width="1.5"/>
+<path d="M486 663L490.2 674.22L502.17 674.75L492.79 682.21L495.99 693.75L486 687.14L476.01 693.75L479.21 682.21L469.83 674.75L481.8 674.22Z" stroke="#000000" stroke-width="1.5"/>
+<path d="M537.5 663L541.7 674.22L553.67 674.75L544.29 682.21L547.49 693.75L537.5 687.14L527.51 693.75L530.71 682.21L521.33 674.75L533.3 674.22Z" stroke="#000000" stroke-width="1.5"/>
+<text x="54" y="720" font-size="9.5" fill="#4c4c4c" stroke="none">The times come from children's hospital guides, listed at kidstimer.app/guides/potty-training-timer.html</text>
+<text x="54" y="733" font-size="9.5" fill="#4c4c4c" stroke="none">With a health worry, ask your child's doctor. Free to print and copy for home and classroom.</text>
+<text x="276.27" y="752" font-size="10" fill="#4c4c4c" stroke="none">kidstimer.app</text>
+</svg>
